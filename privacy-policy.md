@@ -7,7 +7,7 @@ description: Privacy Policy for the Debt Book iOS app
 
 **App:** Debt Book
 **Developer:** Shahanul Haque
-**Effective date:** July 14, 2026
+**Effective date:** August 29, 2026
 **Contact:** [shahanulhaqueshawon@gmail.com](mailto:shahanulhaqueshawon@gmail.com)
 
 Debt Book ("the App", "we", "us") is a personal loan and debt tracker for iOS. This policy explains what data the App handles and how it is protected. **We do not operate an application backend and we do not receive, sell, or share your debt records or contacts.** Your records are stored locally on your device and, if you explicitly use Cloud Backup, in your own private iCloud account.
@@ -19,8 +19,10 @@ Debt Book ("the App", "we", "us") is a personal loan and debt tracker for iOS. T
 - **No backend.** The App has no server of ours. We never receive your financial records.
 - **Local storage.** Your data is stored on your device in a local database (Apple SwiftData).
 - **iCloud backup and restore are optional** and use *your* private iCloud account — not ours.
-- **No analytics, no tracking, no advertising SDKs.**
-- The only network use is for optional iCloud backup and for processing subscription purchases through Apple / RevenueCat.
+- **No ads in the App**, and no ad network SDK inside it.
+- **Anonymous usage analytics and crash reports** are collected so we can see which features are used and fix what breaks. They carry **no names, no notes, and no amounts** — see sections 8 and 9.
+- With your permission (the iOS tracking prompt), your device's advertising identifier is used to measure which advertisement led to an install. You can decline, and change your mind later.
+- Network use: optional iCloud backup, subscription processing through Apple / RevenueCat, analytics and crash reporting, and push notifications.
 
 ---
 
@@ -90,53 +92,104 @@ Manage or cancel your subscription anytime in **iOS Settings → Apple ID → Su
 
 ---
 
-## 8. Data We Do **Not** Receive
+## 8. Analytics & Advertising Measurement
+
+The App records a small, fixed set of **anonymous usage events** so we can see which features people actually use, where they get stuck, and whether an update made things better. They are sent to [Amplitude](https://amplitude.com/privacy) and [Google Firebase Analytics](https://firebase.google.com/support/privacy).
+
+**The complete list of events:** app opened; onboarding started and completed; book created; person added; transaction created; partial payment added; transaction paid off; interest calculated; PDF exported; PIN enabled; iCloud backup enabled; paywall viewed; purchase started; purchase completed. App launches and session starts are recorded automatically.
+
+An event may carry **structural details only** — whether a transaction was a lend or a borrow, whether it had interest or a due date, how many books exist, the subscription product identifier and its price, and whether you are on the free or paid plan.
+
+**Never sent, in any event:** the name, phone number or email of anyone in your books; any amount lent, borrowed, paid or owed; interest figures; note text; photos; PDF contents; or your own profile details. The analytics services cannot see your ledger.
+
+### Advertising identifier & the tracking prompt
+
+We advertise the App. To learn which advertisement led to an install, Firebase can share your device's **advertising identifier (IDFA)** with Google Ads, where it is matched against advertisements you were shown. Under Apple's rules this is *tracking*, so:
+
+- iOS asks your permission first, through the standard **App Tracking Transparency** prompt.
+- **If you decline**, no advertising identifier is read, and iOS additionally blocks the App's analytics traffic to Google's measurement endpoint. The App works exactly the same either way.
+- Change your answer any time: *iOS Settings → Privacy & Security → Tracking*.
+
+Purchase events — which subscription was bought, its price and currency — are also used to measure advertising performance. No advertising network operates inside the App, and we never receive advertising profiles built about you elsewhere.
+
+---
+
+## 9. Crash Reports & Diagnostics
+
+When the App crashes, a report is sent to [Google Crashlytics](https://firebase.google.com/support/privacy) so the bug can be found and fixed. It contains:
+
+- The crash itself — the stack trace and the code that failed
+- Device model, iOS version, App version, and the App's database schema version
+- A randomly generated installation identifier, not tied to you or any account
+
+We also record a report when the App's database fails to open, because the App recovers from that silently and it would otherwise be invisible to us. **No ledger content is ever attached to a crash report** — no names, amounts or notes.
+
+---
+
+## 10. Notifications
+
+- **Due-date reminders are local.** Your device schedules them and they never leave it. No server is involved and we cannot see them. With Discreet Notifications on, names and amounts stay off your lock screen.
+- **Announcements are push notifications** delivered through [Firebase Cloud Messaging](https://firebase.google.com/support/privacy). If you allow notifications, your installation receives a push token — that is what lets an announcement reach everyone at once. The token identifies an installation, not you, and we keep no list of who received what.
+- Turn either off any time in *iOS Settings → Notifications → Debt Book*.
+
+---
+
+## 11. Data We Do **Not** Receive
 
 The developer does **not** receive or have access to:
 
-- Your debts, transactions, names, amounts, or notes
+- Your debts, transactions, amounts, interest terms, or notes
+- The names, phone numbers or email addresses of the people in your books
+- Your own profile details — name, email, phone or photo
 - Your contacts
-- Analytics, usage tracking, device identifiers for advertising
+- Your photos, or any PDF statement you generate
+- Your PIN (only a one-way SHA-256 hash is stored on your device, never sent anywhere)
 - Your location
 - Any data on a server operated by us (we have none)
 
 ---
 
-## 9. Children's Privacy
+## 12. Children's Privacy
 
-The App is not directed to children under 13 and does not knowingly collect data from children. As the App collects no personal data on our servers, no such data is gathered.
+The App is not directed to children under 13 and we do not knowingly collect personal data from children. We operate no server that holds your records, and the analytics and crash data described above carry no personal details. Tracking can be refused outright.
 
 ---
 
-## 10. Your Rights & Control
+## 13. Your Rights & Control
 
 You are in full control of your data:
 
 - **Access / Export:** Export your data from within the App.
 - **Delete:** Delete individual records or clear local data in the App. If you used Cloud Backup, you can manage the App's stored iCloud data through Apple's iCloud settings.
-- Because we hold no copy of your data, deletion on your device (and iCloud) removes it entirely.
+- Because we hold no copy of your ledger, deletion on your device (and iCloud) removes it entirely.
+- **Tracking:** allow or refuse it when the App asks, and change it later in *iOS Settings → Privacy & Security → Tracking*.
+- **Notifications:** turn announcements and reminders off in *iOS Settings → Notifications → Debt Book*.
+- **Analytics:** to ask that analytics and crash reporting be disabled for your installation, or what has been collected, email us.
 
 ---
 
-## 11. Third-Party Services
+## 14. Third-Party Services
 
 | Service | Purpose | Data involved |
 |---|---|---|
 | Apple iCloud | Optional backup/restore | Your saved records, which may include contact details you selected (in your private container) |
 | Apple App Store | Payment processing | Handled by Apple |
 | RevenueCat | Subscription validation | Subscription-related identifiers, purchase/entitlement information, and associated technical information |
+| [Amplitude](https://amplitude.com/privacy) | Product analytics | Anonymous event names and properties, a generated device identifier, app version, device model and OS version |
+| [Google — Firebase Analytics & Crashlytics](https://firebase.google.com/support/privacy) | Product analytics, advertising measurement, crash reporting | The same anonymous events, crash logs and diagnostics, and — only if you allow tracking — your device's advertising identifier |
+| [Google — Firebase Cloud Messaging](https://firebase.google.com/support/privacy) | Push notifications | A push token issued to your installation |
 
-No advertising, analytics, or tracking services are used.
+None of these services receive your debt records, the people in your books, or your notes. No advertising network runs inside the App.
 
 ---
 
-## 12. Changes to This Policy
+## 15. Changes to This Policy
 
 We may update this policy as the App evolves. The "Effective date" above reflects the latest version. Material changes will be reflected here and, where appropriate, in the App.
 
 ---
 
-## 13. Contact
+## 16. Contact
 
 Questions about this policy or your privacy:
 
