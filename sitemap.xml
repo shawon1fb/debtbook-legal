@@ -1,15 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://debtbooktracker.com/</loc>
-    <lastmod>2026-08-15</lastmod>
-  </url>
-  <url>
-    <loc>https://debtbooktracker.com/privacy-policy.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://debtbooktracker.com/screenshots-v2/dashboard.jpg</image:loc>
+      <image:title>Debt Book dashboard — money lent and borrowed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://debtbooktracker.com/screenshots-v2/add-transaction.jpg</image:loc>
+      <image:title>Adding a loan with simple or compound interest</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://debtbooktracker.com/screenshots-v2/books.jpg</image:loc>
+      <image:title>Separate personal and business debt books</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://debtbooktracker.com/screenshots-v2/search.jpg</image:loc>
+      <image:title>Searching people, books and debt payments</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://debtbooktracker.com/screenshots-v2/pin.jpg</image:loc>
+      <image:title>PIN lock protecting private debt records</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://debtbooktracker.com/support.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://debtbooktracker.com/privacy-policy.html</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>

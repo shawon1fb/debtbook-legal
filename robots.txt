@@ -1,3 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /healthz
+Disallow: /404.html
+
 Sitemap: https://debtbooktracker.com/sitemap.xml
