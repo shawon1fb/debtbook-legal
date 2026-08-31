@@ -103,6 +103,22 @@
   .btn-ghost:hover{background:var(--surface-hi); transform:translateY(-2px)}
   .btn svg{width:16px;height:16px}
 
+  /* ---------- App Store badge & QR ---------- */
+  .badge-wrap{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .store-badge{display:inline-block; transition:transform .25s ease}
+  .store-badge:hover{transform:translateY(-2px)}
+  .store-badge img{display:block; width:auto; height:46px}
+  .store-badge img.badge-light{display:none}
+  @media (prefers-color-scheme: light){
+    .store-badge img.badge-dark{display:none}
+    .store-badge img.badge-light{display:block}
+  }
+  .qr-card{flex:none; width:96px; height:96px; border-radius:18px; overflow:hidden;
+    background:#fff; padding:7px; border:1px solid var(--border-hi);
+    box-shadow:0 10px 28px rgba(0,0,0,.25); transition:transform .25s ease}
+  .qr-card:hover{transform:translateY(-2px)}
+  .qr-card img{display:block; width:100%; height:100%}
+
   /* ---------- hero ---------- */
   .hero{padding:96px 0 60px}
   .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center}
@@ -222,6 +238,7 @@
     border:1px solid var(--border-hi); position:relative; overflow:hidden}
   .cta-band h2{font-size:clamp(1.8rem,3.6vw,2.5rem); margin-bottom:14px}
   .cta-band p{color:var(--muted); margin-bottom:30px; font-size:1.05rem}
+  .cta-band .badge-wrap{justify-content:center}
 
   footer{padding:60px 0 40px; border-top:1px solid var(--border)}
   .foot-grid{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px}
@@ -347,9 +364,9 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="btn btn-primary" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.79-.06 1.99-.83 3.34-.71 1.63.14 2.85.87 3.62 2.19-3.19 1.86-2.63 5.7.25 7.03-.53 1.55-1.22 2.99-2.29 3.66zM12.03 7.25c-.15-2.23 1.66-4.09 3.74-4.25.28 2.32-2.16 4.5-3.74 4.25z"/></svg>
-      Download
+    <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+      <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="135" height="46" />
+      <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="135" height="46" />
     </a>
   </div>
 </nav>
@@ -361,10 +378,15 @@
       <h1>Private <span class="accent">debt &amp; IOU tracker</span> for iPhone</h1>
       <p class="lead">Know who owes you — always. Debt Book is a private ledger for money lent and borrowed between people, with automatic interest, separate books, payment tracking, and PIN lock.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.79-.06 1.99-.83 3.34-.71 1.63.14 2.85.87 3.62 2.19-3.19 1.86-2.63 5.7.25 7.03-.53 1.55-1.22 2.99-2.29 3.66zM12.03 7.25c-.15-2.23 1.66-4.09 3.74-4.25.28 2.32-2.16 4.5-3.74 4.25z"/></svg>
-          Download on the App Store
-        </a>
+        <div class="badge-wrap">
+          <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+            <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="135" height="46" />
+            <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="135" height="46" />
+          </a>
+          <a class="qr-card" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Scan the QR code to open Debt Book on the App Store">
+            <img src="qr-code.png" alt="QR code linking to Debt Book on the App Store" width="96" height="96" loading="lazy" decoding="async" />
+          </a>
+        </div>
         <a class="btn btn-ghost" href="#features">See how it works</a>
       </div>
       <div class="trust-row">
@@ -583,10 +605,15 @@
     <div class="cta-band reveal">
       <h2>Start tracking debts in under a minute</h2>
       <p>Free to download. No account required. Your data never leaves your device.</p>
-      <a class="btn btn-primary" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.79-.06 1.99-.83 3.34-.71 1.63.14 2.85.87 3.62 2.19-3.19 1.86-2.63 5.7.25 7.03-.53 1.55-1.22 2.99-2.29 3.66zM12.03 7.25c-.15-2.23 1.66-4.09 3.74-4.25.28 2.32-2.16 4.5-3.74 4.25z"/></svg>
-        Download on the App Store
-      </a>
+      <div class="badge-wrap">
+        <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+          <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="162" height="55" style="height:55px" />
+          <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="162" height="55" style="height:55px" />
+        </a>
+        <a class="qr-card" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Scan the QR code to open Debt Book on the App Store" style="width:112px;height:112px">
+          <img src="qr-code.png" alt="QR code linking to Debt Book on the App Store" width="112" height="112" loading="lazy" decoding="async" />
+        </a>
+      </div>
     </div>
   </div>
 </section>
