@@ -24,9 +24,9 @@
 	reverse_proxy debtbook-site:80
 }
 
-# www redirect — enable ONLY after www.debtbooktracker.com has an A/AAAA record
-# pointing at this server.
-#
-# www.{$DEPLOY_DOMAIN:debtbooktracker.com} {
-# 	redir https://{$DEPLOY_DOMAIN:debtbooktracker.com}{uri} permanent
-# }
+# www → bare domain, path and query kept. Both schemes are listed so that
+# http://www goes straight there in one redirect. Needs an A record for www
+# pointing at this server; without it Caddy keeps retrying the certificate.
+http://www.{$DEPLOY_DOMAIN:debtbooktracker.com}, https://www.{$DEPLOY_DOMAIN:debtbooktracker.com} {
+	redir https://{$DEPLOY_DOMAIN:debtbooktracker.com}{uri} permanent
+}

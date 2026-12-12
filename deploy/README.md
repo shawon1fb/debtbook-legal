@@ -77,13 +77,21 @@ At the registrar of `debtbooktracker.com`:
 | Type | Name | Value | TTL |
 |---|---|---|---|
 | A | `@` | `165.99.219.35` | 300 |
-| A | `www` | `165.99.219.35` | 300 | *(optional — only if you want www)* |
+| A | `www` | `165.99.219.35` | 300 |
 
-Wait until `dig +short debtbooktracker.com` prints `165.99.219.35`. Caddy issues
-the certificate over HTTP-01, so it **fails until DNS resolves**.
+Wait until both print `165.99.219.35`:
 
-If you add `www`, uncomment the `www.` block in `deploy/caddy-site.snippet` and
-re-run step 3.
+```bash
+dig +short debtbooktracker.com
+dig +short www.debtbooktracker.com
+```
+
+Caddy issues the certificates over HTTP-01, so they **fail until DNS resolves**.
+Do not run step 3 before that: Caddy would keep retrying the missing one.
+
+`www` only redirects to the bare domain, keeping the path and query. If a domain
+will never have a `www` record, remove the `www` block from
+`deploy/caddy-site.snippet` and `deploy/Caddyfile` first.
 
 ### Fresh server only (skip for 165.99.219.35 — already provisioned)
 

@@ -9,10 +9,11 @@ __DOMAIN__ {
 	reverse_proxy debtbook-site:80
 }
 
-# www — served only if www.__DOMAIN__ has an A record pointing at this server.
-# Uncomment (and re-run remote-proxy.sh) once the DNS record exists; without it
-# Caddy retries ACME forever.
-# www.__DOMAIN__ {
-# 	redir https://__DOMAIN__{uri} permanent
-# }
+# www → bare domain, path and query kept. Both schemes are listed so that
+# http://www goes straight there in one redirect. Needs an A record for
+# www.__DOMAIN__ pointing at this server BEFORE remote-proxy.sh runs; without it
+# Caddy keeps retrying the certificate.
+http://www.__DOMAIN__, https://www.__DOMAIN__ {
+	redir https://__DOMAIN__{uri} permanent
+}
 # <<< debtbook-legal <<<
