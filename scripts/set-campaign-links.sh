@@ -22,12 +22,13 @@ if ! [[ "$PT" =~ ^[0-9]+$ ]]; then
   exit 1
 fi
 
-APP_URL="https://apps.apple.com/app/id6771255586"
+# The exact form App Store Connect generates. Plain links (/app/id…) are matched too.
+APP_URL="https://apps.apple.com/app/apple-store/id6771255586"
 
 tag() {
   local file="$1" ct="$2"
   sed -i.bak -E \
-    "s#href=\"${APP_URL}(\?[^\"]*)?\"#href=\"${APP_URL}?pt=${PT}\&amp;ct=${ct}\&amp;mt=8\"#g" "$file"
+    "s#href=\"https://apps.apple.com/app/(apple-store/)?id6771255586(\?[^\"]*)?\"#href=\"${APP_URL}?pt=${PT}\&amp;ct=${ct}\&amp;mt=8\"#g" "$file"
   rm -f "${file}.bak"
   printf '%-40s %-24s %s links\n' "$file" "$ct" "$(grep -c "ct=${ct}&amp;" "$file")"
 }

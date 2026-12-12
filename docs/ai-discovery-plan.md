@@ -259,9 +259,9 @@ DebtMe). So links with our own campaign names show which downloads began on this
 site, inside ChatGPT or not. The tag names the page, not the visitor, so this adds
 no tracker and does not conflict with the privacy policy.
 
-The owner creates the first one in App Store Connect → Analytics → Acquisition →
-Campaigns → **+**, which reveals the provider token (`pt`). It is a number and is
-the same for every link. Campaign names to use:
+Set on 12 December 2026 with the provider token from App Store Connect → Analytics →
+Acquisition → Campaigns. The token is the same for every link, so the other names need
+no setup there. Campaign names in use:
 
 | Page | Campaign name (`ct`) |
 |---|---|
@@ -271,15 +271,17 @@ the same for every link. Campaign names to use:
 | Interest and partial payments | `web-loan-interest` |
 | Reminder messages | `web-reminder-messages` |
 
-Then run, with the real number in place of `123456`:
+A new page needs a line in `scripts/set-campaign-links.sh`, then:
 
 ```bash
-bash scripts/set-campaign-links.sh 123456
+bash scripts/set-campaign-links.sh 128575950
 ```
+
+Not tagged: the QR code on the home page, the Smart App Banner and the structured data.
+Downloads through those do not show under a campaign.
 
 Apple shows a campaign only from five downloads, and counts a download only within
 24 hours of the tap ([Apple](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links)).
-Until the number is known, the links stay plain and keep working.
 
 ### 6.3 Visits by assistants, from our own server log
 
@@ -317,7 +319,7 @@ bad answer means nothing.
 
 1. Done: live since 12 December 2026.
 2. Done: the privacy policy went live the same day, with that effective date.
-3. **Create the campaign link** and pass on the `pt` number (section 6.2).
+3. Done: campaign links are set on every page (section 6.2).
 4. **Search Console and Bing Webmaster Tools.** Submit
    `https://debtbooktracker.com/sitemap.xml`. Bing can import the
    site from Search Console. Both need the owner's login.
