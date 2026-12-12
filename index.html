@@ -280,6 +280,7 @@
   .not-card li strong{color:var(--text)}
   .not-card p{margin:16px 0 0; color:var(--muted); font-size:.94rem}
   .checked{text-align:center; color:var(--muted); font-size:.85rem; margin:22px 0 0}
+  .trial{max-width:640px; margin:22px auto 0; text-wrap:pretty}
   .guide-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
   @media (max-width:900px){.guide-grid{grid-template-columns:1fr}}
   .guide{display:block; padding:28px 24px}
@@ -427,8 +428,8 @@
         "priceCurrency": "USD",
         "offers": [
           { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "2 books, 5 people per book and 10 transactions per person. Unlimited payments and interest.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Debt Book Pro Monthly", "price": "1.99", "priceCurrency": "USD", "description": "All Pro features. Renews monthly. 1-week free trial for new subscribers.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Debt Book Pro Yearly", "price": "9.99", "priceCurrency": "USD", "description": "All Pro features. Renews yearly. Costs 58% less than twelve monthly payments.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Debt Book Pro Monthly", "price": "1.99", "priceCurrency": "USD", "description": "All Pro features. Renews monthly. No free trial.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Debt Book Pro Yearly", "price": "9.99", "priceCurrency": "USD", "description": "All Pro features. 1-week free trial for new subscribers, then renews yearly at the normal price unless canceled. Costs 58% less than twelve monthly payments.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
           { "@type": "Offer", "name": "Debt Book Pro Lifetime", "price": "29.99", "priceCurrency": "USD", "description": "All Pro features. One-time purchase, no renewal.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" }
         ]
       }
@@ -691,11 +692,10 @@
         <div class="sub">Renews every month</div>
         <div class="amt">$1.99</div>
         <div class="per">per month</div>
-        <div class="note">1-week free trial for new subscribers</div>
+        <div class="note">No free trial</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>All Pro features</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cancel any time in your Apple Account</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cancel during the trial and pay nothing</li>
         </ul>
       </div>
 
@@ -705,11 +705,11 @@
         <div class="sub">Renews every year</div>
         <div class="amt">$9.99</div>
         <div class="per">per year · about $0.83 a month</div>
-        <div class="note">Compared with twelve monthly payments</div>
+        <div class="note">1-week free trial for new subscribers</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>All Pro features</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cancel any time in your Apple Account</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>No free trial on this plan</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>58% less than twelve monthly payments</li>
         </ul>
       </div>
 
@@ -726,6 +726,8 @@
         </ul>
       </div>
     </div>
+
+    <p class="checked trial reveal">Yearly starts with one free week for new subscribers. It then renews at the normal price, $9.99 a year in the US, unless you cancel. To avoid the charge, cancel at least 24 hours before the week ends. Apple gives each person one introductory offer, so there is no free week if you have already used a Debt Book trial.</p>
 
     <div class="card table-card compare reveal">
       <table>

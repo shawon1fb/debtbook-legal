@@ -344,3 +344,8 @@ The pages carry the app version and date they were checked against. When a relea
 changes a price, a limit, a language, a Pro feature, a reminder text or the interest
 rules, update `index.html`, `support.html` and the three pages, then the dates and
 `sitemap.xml`.
+
+The free trial is set in App Store Connect and can change without a release. Since
+12 December 2026 it is one week on Yearly, for new subscribers, and Monthly has none.
+When it changes, update the two plan cards, the note under them and the two matching
+offers in the structured data, all in `index.html`.
