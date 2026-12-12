@@ -14,6 +14,7 @@ awk -F'"' '
   {
     split($2, req, " "); path = req[2]; ref = $4; agent = $6
     if (path == "" || path == "/healthz") next
+    split($3, res, " "); if (res[1] != 200 && res[1] != 304) next   # scanners probing for secrets
     query = path; sub(/\?.*/, "", path)
 
     if (query ~ /utm_source=chatgpt\.com/ || ref ~ /^https?:\/\/(chatgpt\.com|chat\.openai\.com)/) {

@@ -99,6 +99,10 @@ strong on "interest + offline + no account", weak on plain "IOU" and "who owes m
   took the link from there. DebtMe had 0 US ratings on that day.
 - *Measured here:* in two answers the icon next to Debt Book belonged to another
   app, "EzDebt Book". The name is easy to confuse.
+- *Measured here:* our server log shows `ChatGPT-User`, the agent that opens a page
+  while answering someone, reading the home page and rarely any other. The
+  reads fell each month from September to November. So ChatGPT does use the site, but
+  less and less. User agents can be faked, so this is a sign, not proof.
 - *Inference:* our old home page gave ChatGPT no reason to pick Debt Book for P4.
   It said "interest calculates itself" but never showed a loan being repaid in
   parts, and never stated limits or who the app is not for.
@@ -205,7 +209,7 @@ Checked on 12 December 2026 in the production image, built and run locally: ever
 and redirect, `nginx -t`, internal links and anchors, image files, JSON-LD syntax, FAQ
 markup against the visible text, and the sitemap. Every page was viewed at 375 px
 and 1280 px wide, in light or dark but not both at each width. Not tested: Google's Rich Results Test, which
-needs a live URL or a paste by the owner, and anything on the real server.
+needs a live URL or a paste by the owner.
 
 ---
 
@@ -226,9 +230,9 @@ needs a live URL or a paste by the owner, and anything on the real server.
 
 ## 6. How we will know it worked
 
-Day 0 is the day the pages go live. If that is by **16 December 2026**, read the
-numbers on **13 January 2027** (4 weeks) and decide on **10 February 2027**
-(8 weeks). If it goes live later, move both dates by the same amount.
+Day 0 is **12 December 2026**, the day the pages went live (image `0.0.11`). Read the
+numbers on **13 January 2027** (4 full weeks) and decide on **10 February 2027**
+(8 weeks).
 
 ### 6.1 Main measure: ChatGPT downloads a week
 
@@ -311,12 +315,11 @@ bad answer means nothing.
 
 ## 7. For the owner
 
-1. **Approve going live.** Nothing has been deployed.
-2. **Approve the privacy policy wording** and set its effective date to the day it
-   goes live (now 12 December 2026, in both `privacy-policy.html` and `.md`).
+1. Done: live since 12 December 2026.
+2. Done: the privacy policy went live the same day, with that effective date.
 3. **Create the campaign link** and pass on the `pt` number (section 6.2).
 4. **Search Console and Bing Webmaster Tools.** Submit
-   `https://debtbooktracker.com/sitemap.xml` after going live. Bing can import the
+   `https://debtbooktracker.com/sitemap.xml`. Bing can import the
    site from Search Console. Both need the owner's login.
 5. **The App Store listing is the stronger lever.** For the listing work: the words
    "interest", "partial payments" and "family" belong together early in the
