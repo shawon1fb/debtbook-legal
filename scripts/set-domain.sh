@@ -20,7 +20,7 @@ OLD="https://shawon1fb.github.io/debtbook-legal"
 NEW="${1:-https://debtbooktracker.com}"
 NEW="${NEW%/}"
 
-FILES=(index.html privacy-policy.html support.html robots.txt sitemap.xml)
+FILES=(*.html robots.txt sitemap.xml)
 
 for f in "${FILES[@]}"; do
   [ -f "$f" ] || continue

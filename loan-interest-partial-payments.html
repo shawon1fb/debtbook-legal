@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track a Family Loan with Interest and Partial Payments</title>
+  <meta name="description" content="A $2,000 family loan at 1% a month, repaid in parts, worked out month by month. Plus how Debt Book for iPhone and iPad tracks the interest after each payment." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#05070d" />
+  <link rel="canonical" href="https://debtbooktracker.com/loan-interest-partial-payments.html" />
+  <link rel="icon" href="app-icon-v2.png" />
+  <link rel="apple-touch-icon" href="app-icon-v2.png" />
+  <meta name="apple-itunes-app" content="app-id=6771255586" />
+  <meta property="og:site_name" content="Debt Book" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://debtbooktracker.com/loan-interest-partial-payments.html" />
+  <meta property="og:title" content="How to track a loan with interest when it is paid back in parts" />
+  <meta property="og:description" content="A $2,000 family loan at 1% a month, repaid in parts, worked out month by month. Plus how Debt Book for iPhone and iPad tracks the interest after each payment." />
+  <meta property="og:image" content="https://debtbooktracker.com/screenshots-v2/details.jpg" />
+  <meta property="og:image:width" content="640" />
+  <meta property="og:image:height" content="1390" />
+  <meta property="og:image:alt" content="A loan with interest and partial payments in Debt Book" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="How to track a loan with interest when it is paid back in parts" />
+  <meta name="twitter:description" content="A $2,000 family loan at 1% a month, repaid in parts, worked out month by month. Plus how Debt Book for iPhone and iPad tracks the interest after each payment." />
+  <meta name="twitter:image" content="https://debtbooktracker.com/screenshots-v2/details.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://debtbooktracker.com/loan-interest-partial-payments.html#webpage",
+      "url": "https://debtbooktracker.com/loan-interest-partial-payments.html",
+      "name": "How to track a loan with interest when it is paid back in parts",
+      "description": "A $2,000 family loan at 1% a month, repaid in parts, worked out month by month. Plus how Debt Book for iPhone and iPad tracks the interest after each payment.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://debtbooktracker.com/#website"
+      },
+      "about": {
+        "@id": "https://debtbooktracker.com/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://debtbooktracker.com/loan-interest-partial-payments.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://debtbooktracker.com/loan-interest-partial-payments.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://debtbooktracker.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Loan interest and partial payments"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root{
+      --bg:#05070d; --surface:rgba(255,255,255,.045); --surface-hi:rgba(255,255,255,.08);
+      --border:rgba(255,255,255,.09); --border-hi:rgba(255,255,255,.16);
+      --text:#eef2fb; --muted:#98a2b8; --link:#7db2ff;
+      --blue:#3b82f6; --gold:#ffc94a; --green:#34d399;
+      --radius:18px; --shadow:0 20px 60px rgba(0,0,0,.45);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f3f5fb; --surface:rgba(10,15,30,.035); --surface-hi:rgba(10,15,30,.06);
+        --border:rgba(10,15,30,.1); --border-hi:rgba(10,15,30,.16);
+        --text:#0e1424; --muted:#4c5670; --link:#1d4ed8; --shadow:0 20px 60px rgba(20,30,60,.12); }
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:var(--bg); color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.65;
+      overflow-x:hidden; position:relative}
+    a{color:var(--link); text-underline-offset:3px}
+    .bg-orbs{position:fixed; inset:0; z-index:-2; overflow:hidden; pointer-events:none}
+    .orb{position:absolute; border-radius:50%; filter:blur(90px); opacity:.35}
+    .orb.o1{width:480px;height:480px; background:radial-gradient(circle,var(--blue) 0%,transparent 70%); top:-200px; left:-160px}
+    .orb.o2{width:420px;height:420px; background:radial-gradient(circle,var(--gold) 0%,transparent 70%); top:80px; right:-240px}
+
+    nav{position:sticky; top:0; z-index:50; backdrop-filter:blur(20px) saturate(160%);
+      background:color-mix(in srgb, var(--bg) 72%, transparent); border-bottom:1px solid var(--border)}
+    nav .inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 20px; max-width:760px; margin:0 auto}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; font-size:1.02rem; color:var(--text); text-decoration:none}
+    .brand img{width:30px;height:30px;border-radius:8px}
+    .store-badge{display:inline-block}
+    .store-badge img{display:block; width:auto; height:40px}
+    .store-badge img.badge-light{display:none}
+    @media (prefers-color-scheme: light){
+      .store-badge img.badge-dark{display:none}
+      .store-badge img.badge-light{display:block}
+    }
+
+    main{max-width:760px; margin:0 auto; padding:44px 20px 24px}
+    .crumb{font-size:.88rem; color:var(--muted); margin:0 0 18px}
+    h1{font-size:clamp(1.95rem,5.4vw,2.7rem); line-height:1.12; letter-spacing:-.03em; font-weight:800; margin:0 0 20px; text-wrap:balance}
+    h2{font-size:1.45rem; line-height:1.25; letter-spacing:-.02em; margin:52px 0 14px; scroll-margin-top:80px}
+    h3{font-size:1.08rem; margin:0 0 6px}
+    p,li{font-size:1.03rem}
+    p{margin:0 0 16px}
+    ul,ol{margin:0 0 18px; padding-left:22px}
+    li{margin-bottom:8px}
+    .lead{font-size:1.14rem; line-height:1.65}
+    .muted{color:var(--muted)}
+    .small{font-size:.9rem; color:var(--muted)}
+    .card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:22px 24px; margin:0 0 18px}
+    .card > :last-child{margin-bottom:0}
+    .table-wrap{overflow-x:auto; margin:0 0 18px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:6px 20px}
+    table{width:100%; border-collapse:collapse; font-size:.95rem}
+    caption{text-align:left; font-weight:700; padding:12px 0 6px}
+    th,td{text-align:left; vertical-align:top; padding:12px 16px 12px 0; border-bottom:1px solid var(--border)}
+    th:last-child,td:last-child{padding-right:0}
+    tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+    thead th{font-size:.82rem; color:var(--muted)}
+    tbody th{font-weight:700}
+    td{color:var(--muted)}
+    .num{font-variant-numeric:tabular-nums; white-space:nowrap}
+    tr.total th,tr.total td{color:var(--text); font-weight:700}
+    code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em; overflow-wrap:anywhere}
+    .shot{margin:8px 0 22px; text-align:center}
+    .shot img{width:230px; max-width:70%; height:auto; border-radius:28px; border:1px solid var(--border-hi); box-shadow:var(--shadow)}
+    .shot figcaption{font-size:.88rem; color:var(--muted); margin-top:12px}
+    blockquote{margin:0 0 12px; padding:0 0 0 14px; border-left:3px solid var(--gold); font-size:1.03rem}
+    .msg{display:grid; gap:4px; margin-bottom:14px}
+    .msg .small{margin:0}
+    .copy{justify-self:start; font:inherit; font-size:.86rem; font-weight:700; color:var(--text); background:var(--surface-hi);
+      border:1px solid var(--border-hi); border-radius:999px; padding:9px 18px; min-height:44px; cursor:pointer}
+    .copy[hidden]{display:none}
+    .get{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-top:44px}
+    .get .txt{flex:1 1 280px}
+    .get p{margin:4px 0 0; color:var(--muted); font-size:.95rem}
+    footer{max-width:760px; margin:0 auto; padding:26px 20px 44px; border-top:1px solid var(--border)}
+    footer .row{display:flex; flex-wrap:wrap; gap:10px 22px; font-size:.92rem}
+  </style>
+</head>
+<body>
+  <div class="bg-orbs"><div class="orb o1"></div><div class="orb o2"></div></div>
+
+  <nav>
+    <div class="inner">
+      <a class="brand" href="/"><picture><source srcset="app-icon-v2.webp" type="image/webp" /><img src="app-icon-v2.png" alt="" width="30" height="30" decoding="async" /></picture> Debt Book</a>
+      <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+        <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="117" height="40" />
+        <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="117" height="40" />
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <p class="crumb"><a href="/">Home</a> / Loan interest and partial payments</p>
+    <h1>How to track a loan with interest when it is paid back in parts</h1>
+    <p class="lead">Charge interest only on the part not yet repaid, and work it out again after every payment. On a $2,000 loan at 1% a month, two payments of $500 cut six months of interest from $120 to $80.</p>
+    <p>Debt Book, an app for iPhone and iPad, does this sum for personal loans between friends and family. You record each payment, and it updates the interest and what is left. Here is the full example, so you can check the app or do it by hand.</p>
+
+    <h2 id="example">The example: $2,000 to a brother, repaid in parts</h2>
+    <p>You lend $2,000 on January 1 at 1% a month, simple interest, due July 1. He pays $500 on February 15 and $500 on April 15.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Month</th><th scope="col">Not yet repaid</th><th scope="col">Interest at 1%</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">January</th><td class="num">$2,000</td><td class="num">$20.00</td></tr>
+          <tr><th scope="row">February <span class="muted">(pays $500)</span></th><td class="num">$1,500</td><td class="num">$15.00</td></tr>
+          <tr><th scope="row">March</th><td class="num">$1,500</td><td class="num">$15.00</td></tr>
+          <tr><th scope="row">April <span class="muted">(pays $500)</span></th><td class="num">$1,000</td><td class="num">$10.00</td></tr>
+          <tr><th scope="row">May</th><td class="num">$1,000</td><td class="num">$10.00</td></tr>
+          <tr><th scope="row">June</th><td class="num">$1,000</td><td class="num">$10.00</td></tr>
+          <tr class="total"><th scope="row">Total interest</th><td></td><td class="num">$80.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>On July 1 he owes $2,000 + $80 − $1,000 = <strong>$1,080</strong>. Without the two payments it would be $2,120.</p>
+    <p>By hand, the rule for each month is: <strong>amount not yet repaid × rate ÷ 100</strong>.</p>
+
+    <h2 id="simple-or-compound">Simple or compound?</h2>
+    <p>With simple interest, interest never earns interest. With compound interest, each month’s interest is added to the amount the next month is charged on. For a small loan over a few months the gap is small:</p>
+    <div class="table-wrap">
+      <table>
+        <caption>$2,000 at 1% a month for six months</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Simple</th><th scope="col">Compound</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">With the two $500 payments</th><td class="num">$80.00</td><td class="num">$82.39</td></tr>
+          <tr><th scope="row">With no payments</th><td class="num">$120.00</td><td class="num">$123.04</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Between family members, simple interest is easier to explain and easier to check.</p>
+
+    <h2 id="steps">Set it up in Debt Book</h2>
+    <ol>
+      <li>Start a new transaction, choose <strong>Lend</strong>, and enter the person and the amount.</li>
+      <li>Set the loan date and the due date.</li>
+      <li>Turn on <strong>Calculate Interest</strong>. Enter the rate, choose <strong>Simple</strong> or <strong>Compound</strong>, and choose daily, weekly, monthly or yearly.</li>
+      <li>Save. With a due date set, the total already includes the interest up to that day.</li>
+      <li>Each time you get money, open the loan and tap <strong>Record Payment</strong>. The interest and the remaining amount are worked out again.</li>
+    </ol>
+    <figure class="shot">
+      <picture><source srcset="screenshots-v2/details.webp" type="image/webp" /><img src="screenshots-v2/details.jpg" alt="A loan in Debt Book with total plus interest, the amount collected, the amount remaining, the interest rate and the Record Payment button" width="640" height="1390" loading="lazy" decoding="async" /></picture>
+      <figcaption>A loan with simple monthly interest: the total, what came back, and what is left.</figcaption>
+    </figure>
+    <p>Interest and payments are unlimited on the free plan. Sharing the loan as a PDF statement is part of Debt Book Pro.</p>
+
+    <h2 id="rules">The rules Debt Book follows</h2>
+    <p>Two people can get different numbers from the same loan because their method differs. These are the exact rules in version 1.0.35.</p>
+    <ul>
+      <li><strong>Only full periods count.</strong> A monthly rate adds interest when a month is complete, not day by day.</li>
+      <li><strong>Pay before the period ends and it counts.</strong> A payment on February 15 lowers the interest for February. A payment on the day the period closes does not.</li>
+      <li><strong>A payment comes off the loan itself first.</strong> Many bank loans take it off the interest first, so a bank’s figure can be a little higher.</li>
+      <li><strong>The rate is per period.</strong> For 6% a year with monthly interest, enter 0.5. If you choose yearly, interest is added only after each full year.</li>
+      <li><strong>With a due date,</strong> interest is counted up to that date and then stops. If you both agree to extend the loan, move the date.</li>
+      <li><strong>With no due date,</strong> interest is counted up to the last time you recorded a payment or edited the loan.</li>
+    </ul>
+
+    <h2 id="not">What it does not do</h2>
+    <p>Debt Book does not draw up a schedule of fixed installments, send or collect money, or write a contract. If you need a fixed plan, use an app or a spreadsheet with a repayment schedule. <a href="track-money-lent.html#other-apps">When another app fits better</a></p>
+
+    <h2 id="allowed">Can you charge a friend interest?</h2>
+    <p>Agree on the rate before the money moves, and write it down where both of you can see it. Limits on interest and the tax rules depend on the country, and sometimes the state, so check the rule where you live before a large loan. This page is not legal or tax advice.</p>
+
+    <div class="card get">
+      <div class="txt">
+        <h3>Debt Book for iPhone and iPad</h3>
+        <p>Free plan: 2 books, 5 people per book, 10 transactions per person, unlimited payments and interest. No account. Pro from $1.99 a month in the US. <a href="/#pricing">Compare free and Pro</a></p>
+      </div>
+      <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+        <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="135" height="46" />
+        <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="135" height="46" />
+      </a>
+    </div>
+    <p class="small">Written December 12, 2026, and checked against Debt Book 1.0.35. Found a mistake? <a href="support.html">Tell us</a>.</p>
+  </main>
+
+  <footer>
+    <div class="row">
+      <a href="/">Home</a>
+      <a href="track-money-lent.html">Track money lent</a>
+      <a href="payment-reminder-messages.html">Reminder messages</a>
+      <a href="support.html">Support</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>

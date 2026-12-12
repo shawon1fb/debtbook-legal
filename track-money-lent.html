@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Keep Track of Money You Lent to Friends and Family</title>
+  <meta name="description" content="What to write down when you lend money, a spreadsheet formula that works, and how to choose between a notebook, a bill splitter and an IOU app for iPhone." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#05070d" />
+  <link rel="canonical" href="https://debtbooktracker.com/track-money-lent.html" />
+  <link rel="icon" href="app-icon-v2.png" />
+  <link rel="apple-touch-icon" href="app-icon-v2.png" />
+  <meta name="apple-itunes-app" content="app-id=6771255586" />
+  <meta property="og:site_name" content="Debt Book" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://debtbooktracker.com/track-money-lent.html" />
+  <meta property="og:title" content="How to keep track of money you lent to friends and family" />
+  <meta property="og:description" content="What to write down when you lend money, a spreadsheet formula that works, and how to choose between a notebook, a bill splitter and an IOU app for iPhone." />
+  <meta property="og:image" content="https://debtbooktracker.com/screenshots-v2/dashboard.jpg" />
+  <meta property="og:image:width" content="640" />
+  <meta property="og:image:height" content="1390" />
+  <meta property="og:image:alt" content="Debt Book home screen with money lent and borrowed" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="How to keep track of money you lent to friends and family" />
+  <meta name="twitter:description" content="What to write down when you lend money, a spreadsheet formula that works, and how to choose between a notebook, a bill splitter and an IOU app for iPhone." />
+  <meta name="twitter:image" content="https://debtbooktracker.com/screenshots-v2/dashboard.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://debtbooktracker.com/track-money-lent.html#webpage",
+      "url": "https://debtbooktracker.com/track-money-lent.html",
+      "name": "How to keep track of money you lent to friends and family",
+      "description": "What to write down when you lend money, a spreadsheet formula that works, and how to choose between a notebook, a bill splitter and an IOU app for iPhone.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://debtbooktracker.com/#website"
+      },
+      "about": {
+        "@id": "https://debtbooktracker.com/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://debtbooktracker.com/track-money-lent.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://debtbooktracker.com/track-money-lent.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://debtbooktracker.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Track money lent"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root{
+      --bg:#05070d; --surface:rgba(255,255,255,.045); --surface-hi:rgba(255,255,255,.08);
+      --border:rgba(255,255,255,.09); --border-hi:rgba(255,255,255,.16);
+      --text:#eef2fb; --muted:#98a2b8; --link:#7db2ff;
+      --blue:#3b82f6; --gold:#ffc94a; --green:#34d399;
+      --radius:18px; --shadow:0 20px 60px rgba(0,0,0,.45);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f3f5fb; --surface:rgba(10,15,30,.035); --surface-hi:rgba(10,15,30,.06);
+        --border:rgba(10,15,30,.1); --border-hi:rgba(10,15,30,.16);
+        --text:#0e1424; --muted:#4c5670; --link:#1d4ed8; --shadow:0 20px 60px rgba(20,30,60,.12); }
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:var(--bg); color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.65;
+      overflow-x:hidden; position:relative}
+    a{color:var(--link); text-underline-offset:3px}
+    .bg-orbs{position:fixed; inset:0; z-index:-2; overflow:hidden; pointer-events:none}
+    .orb{position:absolute; border-radius:50%; filter:blur(90px); opacity:.35}
+    .orb.o1{width:480px;height:480px; background:radial-gradient(circle,var(--blue) 0%,transparent 70%); top:-200px; left:-160px}
+    .orb.o2{width:420px;height:420px; background:radial-gradient(circle,var(--gold) 0%,transparent 70%); top:80px; right:-240px}
+
+    nav{position:sticky; top:0; z-index:50; backdrop-filter:blur(20px) saturate(160%);
+      background:color-mix(in srgb, var(--bg) 72%, transparent); border-bottom:1px solid var(--border)}
+    nav .inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 20px; max-width:760px; margin:0 auto}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; font-size:1.02rem; color:var(--text); text-decoration:none}
+    .brand img{width:30px;height:30px;border-radius:8px}
+    .store-badge{display:inline-block}
+    .store-badge img{display:block; width:auto; height:40px}
+    .store-badge img.badge-light{display:none}
+    @media (prefers-color-scheme: light){
+      .store-badge img.badge-dark{display:none}
+      .store-badge img.badge-light{display:block}
+    }
+
+    main{max-width:760px; margin:0 auto; padding:44px 20px 24px}
+    .crumb{font-size:.88rem; color:var(--muted); margin:0 0 18px}
+    h1{font-size:clamp(1.95rem,5.4vw,2.7rem); line-height:1.12; letter-spacing:-.03em; font-weight:800; margin:0 0 20px; text-wrap:balance}
+    h2{font-size:1.45rem; line-height:1.25; letter-spacing:-.02em; margin:52px 0 14px; scroll-margin-top:80px}
+    h3{font-size:1.08rem; margin:0 0 6px}
+    p,li{font-size:1.03rem}
+    p{margin:0 0 16px}
+    ul,ol{margin:0 0 18px; padding-left:22px}
+    li{margin-bottom:8px}
+    .lead{font-size:1.14rem; line-height:1.65}
+    .muted{color:var(--muted)}
+    .small{font-size:.9rem; color:var(--muted)}
+    .card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:22px 24px; margin:0 0 18px}
+    .card > :last-child{margin-bottom:0}
+    .table-wrap{overflow-x:auto; margin:0 0 18px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:6px 20px}
+    table{width:100%; border-collapse:collapse; font-size:.95rem}
+    caption{text-align:left; font-weight:700; padding:12px 0 6px}
+    th,td{text-align:left; vertical-align:top; padding:12px 16px 12px 0; border-bottom:1px solid var(--border)}
+    th:last-child,td:last-child{padding-right:0}
+    tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+    thead th{font-size:.82rem; color:var(--muted)}
+    tbody th{font-weight:700}
+    td{color:var(--muted)}
+    .num{font-variant-numeric:tabular-nums; white-space:nowrap}
+    tr.total th,tr.total td{color:var(--text); font-weight:700}
+    code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em; overflow-wrap:anywhere}
+    .shot{margin:8px 0 22px; text-align:center}
+    .shot img{width:230px; max-width:70%; height:auto; border-radius:28px; border:1px solid var(--border-hi); box-shadow:var(--shadow)}
+    .shot figcaption{font-size:.88rem; color:var(--muted); margin-top:12px}
+    blockquote{margin:0 0 12px; padding:0 0 0 14px; border-left:3px solid var(--gold); font-size:1.03rem}
+    .msg{display:grid; gap:4px; margin-bottom:14px}
+    .msg .small{margin:0}
+    .copy{justify-self:start; font:inherit; font-size:.86rem; font-weight:700; color:var(--text); background:var(--surface-hi);
+      border:1px solid var(--border-hi); border-radius:999px; padding:9px 18px; min-height:44px; cursor:pointer}
+    .copy[hidden]{display:none}
+    .get{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-top:44px}
+    .get .txt{flex:1 1 280px}
+    .get p{margin:4px 0 0; color:var(--muted); font-size:.95rem}
+    footer{max-width:760px; margin:0 auto; padding:26px 20px 44px; border-top:1px solid var(--border)}
+    footer .row{display:flex; flex-wrap:wrap; gap:10px 22px; font-size:.92rem}
+  </style>
+</head>
+<body>
+  <div class="bg-orbs"><div class="orb o1"></div><div class="orb o2"></div></div>
+
+  <nav>
+    <div class="inner">
+      <a class="brand" href="/"><picture><source srcset="app-icon-v2.webp" type="image/webp" /><img src="app-icon-v2.png" alt="" width="30" height="30" decoding="async" /></picture> Debt Book</a>
+      <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+        <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="117" height="40" />
+        <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="117" height="40" />
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <p class="crumb"><a href="/">Home</a> / Track money lent</p>
+    <h1>How to keep track of money you lent to friends and family</h1>
+    <p class="lead">On the day you lend, write down who, how much, the date, and when it is due. After that, log every repayment with its date, so what is left is never a matter of memory.</p>
+    <p>A notebook or a spreadsheet can do that. Debt Book, an app for iPhone and iPad, does the subtraction for you, shows who owes you person by person, and writes the reminder when you need one.</p>
+
+    <h2 id="what-to-write">What to write down</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Note</th><th scope="col">Why it matters later</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Who, and which way</th><td>You may also owe them. Keep both directions, so you can see the net amount.</td></tr>
+          <tr><th scope="row">Amount and date</th><td>“About three hundred, sometime in spring” is how arguments start.</td></tr>
+          <tr><th scope="row">How it was paid</th><td>Cash leaves no trace. Keep a photo of the transfer or a short text that confirms it.</td></tr>
+          <tr><th scope="row">When it is due</th><td>If you agreed no date, write that too. Then you know you still need to ask.</td></tr>
+          <tr><th scope="row">Interest, or none</th><td>Agree on it before the money moves. <a href="loan-interest-partial-payments.html">How interest works when it is repaid in parts</a></td></tr>
+          <tr><th scope="row">Every repayment</th><td>Date and amount, every time. Small ones are the easiest to forget.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Then send the other person the same facts the same day: “I’ve noted $300 from today, back by the end of March.” If they remember it differently, you both find out now instead of in a year.</p>
+
+    <h2 id="which-tool">Notebook, spreadsheet or app?</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Tool</th><th scope="col">Good when</th><th scope="col">Weak when</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Notebook</th><td>One or two loans, paid back in one go</td><td>Repayments come in parts, or the notebook is at home</td></tr>
+          <tr><th scope="row">Spreadsheet</th><td>You like formulas and sit at a computer</td><td>You are handed cash and only have your phone</td></tr>
+          <tr><th scope="row">Bank or payment app history</th><td>Proving that money moved</td><td>It does not know it was a loan, what is left, or what was paid in cash</td></tr>
+          <tr><th scope="row">Bill splitter</th><td>Trips, rent and dinners shared by a group</td><td>One person lent another a sum and it comes back slowly</td></tr>
+          <tr><th scope="row">Loan and IOU app</th><td>Several people, repayments in parts, due dates or interest</td><td>Both of you must edit one shared record. Check that the app offers it</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="spreadsheet">A spreadsheet that works</h2>
+    <p>Use one row for each event, never one row for each person. Four columns are enough: <strong>A</strong> Date, <strong>B</strong> Person, <strong>C</strong> Type (lent or repaid), <strong>D</strong> Amount. What Sam still owes you is then:</p>
+    <div class="card"><code>=SUMIFS(D:D,B:B,"Sam",C:C,"lent")-SUMIFS(D:D,B:B,"Sam",C:C,"repaid")</code></div>
+    <p>This works in Excel and Google Sheets. It has no interest and no reminders, but every payment stays visible.</p>
+
+    <h2 id="debt-book">The same thing in Debt Book</h2>
+    <ol>
+      <li>Start a new transaction and choose <strong>Lend</strong>. Pick the person from your contacts or type a name, then enter the amount, the loan date and, if you have one, the due date.</li>
+      <li>When money comes back, open the loan and tap <strong>Record Payment</strong>. Any amount is fine. The remaining balance updates.</li>
+      <li>Open the person to see what they owe you, what you owe them, and the net balance.</li>
+      <li>When it is time to ask, tap <strong>Send Reminder</strong>. Debt Book <a href="payment-reminder-messages.html">writes the message</a> and you send it.</li>
+    </ol>
+    <figure class="shot">
+      <picture><source srcset="screenshots-v2/dashboard.webp" type="image/webp" /><img src="screenshots-v2/dashboard.jpg" alt="Debt Book home screen with total money lent and borrowed and a list of people" width="640" height="1390" loading="lazy" decoding="async" /></picture>
+      <figcaption>The home screen adds up what you lent and what you borrowed.</figcaption>
+    </figure>
+    <p>It works offline and needs no account. Your records stay on your device, and the other person does not need the app.</p>
+
+    <h2 id="other-apps">When another app fits better</h2>
+    <p>Debt Book is not the right tool for everyone. These notes come from each app’s US App Store page on December 12, 2026.</p>
+    <ul>
+      <li><strong>You split group costs, or everyone should see the same balance.</strong> <a href="https://apps.apple.com/us/app/splitwise/id458023433">Splitwise</a> is made for shared expenses, and everyone in the group can log in.</li>
+      <li><strong>Each loan is in a different currency.</strong> <a href="https://apps.apple.com/us/app/debt-tracker-who-owes-me/id1632402707">Debt Tracker: Who Owes Me?</a> keeps debts in several currencies. Debt Book uses one currency at a time.</li>
+      <li><strong>You want a fixed repayment schedule.</strong> <a href="https://apps.apple.com/us/app/loan-tracker-you-owe-me/id1147058670">Loan Tracker: You Owe Me</a> builds repayment plans with weekly or monthly payments. Debt Book records payments as they come.</li>
+      <li><strong>You use Android.</strong> Debt Book runs on iPhone and iPad only.</li>
+    </ul>
+
+    <h2 id="agreement">Is a record the same as an agreement?</h2>
+    <p>No. A list, a text or an app helps you both remember, but it is not a contract. For a sum you could not afford to lose, write down the terms and have both people sign. The rules differ from place to place, so get local advice if it matters.</p>
+
+    <div class="card get">
+      <div class="txt">
+        <h3>Debt Book for iPhone and iPad</h3>
+        <p>Free plan: 2 books, 5 people per book, 10 transactions per person, unlimited payments and interest. No account. Pro from $1.99 a month in the US. <a href="/#pricing">Compare free and Pro</a></p>
+      </div>
+      <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
+        <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="135" height="46" />
+        <img class="badge-light" src="app-store-badge-white.svg" alt="Download on the App Store" width="135" height="46" />
+      </a>
+    </div>
+    <p class="small">Written December 12, 2026, and checked against Debt Book 1.0.35. Found a mistake? <a href="support.html">Tell us</a>.</p>
+  </main>
+
+  <footer>
+    <div class="row">
+      <a href="/">Home</a>
+      <a href="loan-interest-partial-payments.html">Loan interest</a>
+      <a href="payment-reminder-messages.html">Reminder messages</a>
+      <a href="support.html">Support</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>

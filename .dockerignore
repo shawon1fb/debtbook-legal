@@ -12,3 +12,4 @@ docker-compose*.yml
 Dockerfile
 *.log
 node_modules/
+docs/

@@ -13,6 +13,9 @@ behind Caddy (automatic HTTPS) on the same VPS as taxhelperbd.com.
 | `index.html` | `/` |
 | `privacy-policy.html` | `/privacy-policy.html` (also `/privacy-policy`) |
 | `support.html` | `/support.html` |
+| `track-money-lent.html` | `/track-money-lent.html` |
+| `loan-interest-partial-payments.html` | `/loan-interest-partial-payments.html` |
+| `payment-reminder-messages.html` | `/payment-reminder-messages.html` |
 | `404.html` | any unknown path |
 | `robots.txt`, `sitemap.xml` | `/robots.txt`, `/sitemap.xml` |
 
@@ -24,6 +27,16 @@ Assets: `app-icon-v2.png`, `screenshots-v2/*.jpg`.
 docker compose up -d --build     # http://localhost:8090
 docker compose down
 ```
+
+## Measure
+
+How the site is meant to bring in downloads from ChatGPT and other assistants, and how
+to tell whether it works: [docs/ai-discovery-plan.md](docs/ai-discovery-plan.md).
+
+- `scripts/set-campaign-links.sh <pt>` adds App Store campaign tags to the store links.
+- `scripts/ai-traffic.sh` counts assistant and crawler requests in the nginx log.
+
+The guides quote prices, limits and interest rules. Check them after each app release.
 
 ## Deploy
 

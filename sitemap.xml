@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://debtbooktracker.com/</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,6 +13,10 @@
     <image:image>
       <image:loc>https://debtbooktracker.com/screenshots-v2/add-transaction.jpg</image:loc>
       <image:title>Adding a loan with simple or compound interest</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://debtbooktracker.com/screenshots-v2/details.jpg</image:loc>
+      <image:title>A loan with interest, payments and the remaining amount</image:title>
     </image:image>
     <image:image>
       <image:loc>https://debtbooktracker.com/screenshots-v2/books.jpg</image:loc>
@@ -28,8 +32,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://debtbooktracker.com/track-money-lent.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://debtbooktracker.com/loan-interest-partial-payments.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://debtbooktracker.com/payment-reminder-messages.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://debtbooktracker.com/support.html</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

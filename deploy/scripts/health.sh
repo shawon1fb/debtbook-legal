@@ -10,7 +10,7 @@
 #   2. nginx answering inside the docker network (/healthz)
 #   3. Caddy container running + the debtbook route present in its Caddyfile
 #   4. public HTTP → HTTPS redirect
-#   5. public HTTPS pages (/, /privacy-policy.html, /support.html)
+#   5. public HTTPS pages (home, privacy policy, support, guides)
 #   6. TLS certificate expiry
 #   7. disk space on the server
 #
@@ -131,7 +131,8 @@ else
     *)       fail "http:// → ${RCODE}" ;;
   esac
 
-  for p in / /privacy-policy.html /support.html /healthz; do
+  for p in / /privacy-policy.html /support.html /track-money-lent.html \
+           /loan-interest-partial-payments.html /payment-reminder-messages.html /healthz; do
     PCODE="$(http_code "https://${DOMAIN}${p}")"
     [ "$PCODE" = "200" ] && pass "https://${DOMAIN}${p} → 200" \
                          || fail "https://${DOMAIN}${p} → ${PCODE}"

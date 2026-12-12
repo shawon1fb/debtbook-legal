@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="google-site-verification" content="PRg4G-SoKYa6Dk7vQv1cUkKDnpJ5sPOTJ_ekxPyiOuo" />
-<title>Debt Tracker &amp; IOU App for iPhone | Debt Book</title>
-<meta name="description" content="Track money you lend or borrow with Debt Book, a private debt and IOU tracker for iPhone. Manage payments, interest, books, and iCloud backup." />
+<title>Debt Tracker &amp; IOU App for iPhone and iPad | Debt Book</title>
+<meta name="description" content="Debt Book tracks money you lend and borrow, person by person: partial payments, interest and reminder messages. Free plan, no account, works offline. iPhone and iPad." />
 <meta name="author" content="Shahanul Haque" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#05070d" />
@@ -13,18 +13,18 @@
 <link rel="icon" href="app-icon-v2.png" />
 <meta property="og:site_name" content="Debt Book" />
 <meta property="og:url" content="https://debtbooktracker.com/" />
-<meta property="og:title" content="Debt Tracker &amp; IOU App for iPhone | Debt Book" />
-<meta property="og:description" content="Track money you lend or borrow with a private debt and IOU tracker for iPhone." />
+<meta property="og:title" content="Debt Tracker &amp; IOU App for iPhone and iPad | Debt Book" />
+<meta property="og:description" content="Track money you lend and borrow, person by person: partial payments, interest and reminder messages. iPhone and iPad." />
 <meta property="og:image" content="https://debtbooktracker.com/screenshots-v2/dashboard.jpg" />
 <meta property="og:image:width" content="640" />
 <meta property="og:image:height" content="1390" />
-<meta property="og:image:alt" content="Debt Book debt and IOU tracker dashboard for iPhone" />
+<meta property="og:image:alt" content="Debt Book dashboard showing money lent and borrowed" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Debt Tracker &amp; IOU App for iPhone | Debt Book" />
-<meta name="twitter:description" content="Track money you lend or borrow with a private debt and IOU tracker for iPhone." />
+<meta name="twitter:title" content="Debt Tracker &amp; IOU App for iPhone and iPad | Debt Book" />
+<meta name="twitter:description" content="Track money you lend and borrow, person by person: partial payments, interest and reminder messages. iPhone and iPad." />
 <meta name="twitter:image" content="https://debtbooktracker.com/screenshots-v2/dashboard.jpg" />
-<meta name="twitter:image:alt" content="Debt Book debt and IOU tracker dashboard for iPhone" />
+<meta name="twitter:image:alt" content="Debt Book dashboard showing money lent and borrowed" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta name="apple-itunes-app" content="app-id=6771255586" />
@@ -39,14 +39,14 @@
     --border:rgba(255,255,255,.09); --border-hi:rgba(255,255,255,.16);
     --text:#eef2fb; --muted:#98a2b8; --muted-2:#6b7590;
     --blue:#3b82f6; --blue-2:#2563eb; --gold:#ffc94a; --gold-2:#ffb020;
-    --green:#34d399; --red:#f87171;
+    --green:#34d399; --red:#f87171; --link:#7db2ff;
     --radius:20px; --radius-lg:28px;
     --shadow: 0 20px 60px rgba(0,0,0,.45);
   }
   @media (prefers-color-scheme: light){
     :root{ --bg:#f3f5fb; --bg2:#e9edf7; --surface:rgba(10,15,30,.035); --surface-hi:rgba(10,15,30,.06);
       --border:rgba(10,15,30,.08); --border-hi:rgba(10,15,30,.14);
-      --text:#0e1424; --muted:#4c5670; --muted-2:#7b869e; --shadow:0 20px 60px rgba(20,30,60,.12); }
+      --text:#0e1424; --muted:#4c5670; --muted-2:#7b869e; --link:#1d4ed8; --shadow:0 20px 60px rgba(20,30,60,.12); }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -256,6 +256,36 @@
   .price-card ul li{display:flex; gap:8px; font-size:.86rem; color:var(--muted)}
   .price-card ul svg{width:15px;height:15px;color:var(--green); flex-shrink:0; margin-top:2px}
 
+  /* ---------- facts, comparison table, guides ---------- */
+  .text-link{color:var(--link); text-decoration:underline; text-underline-offset:3px}
+  .facts-grid{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:20px; align-items:start}
+  @media (max-width:900px){.facts-grid{grid-template-columns:1fr}}
+  .table-card{padding:10px 26px}
+  .table-card:hover,.not-card:hover{transform:none}
+  .table-card table{width:100%; border-collapse:collapse; font-size:.94rem}
+  .table-card th,.table-card td{padding:13px 0; text-align:left; vertical-align:top; border-bottom:1px solid var(--border)}
+  .table-card tbody tr:last-child th,.table-card tbody tr:last-child td{border-bottom:0}
+  .table-card th{font-weight:700; padding-right:18px}
+  .table-card td{color:var(--muted)}
+  .facts th{width:128px}
+  @media (max-width:520px){.table-card{padding:8px 18px}.facts th{width:104px}}
+  .compare{max-width:760px; margin:28px auto 0}
+  .compare caption{text-align:left; font-weight:800; font-size:1.1rem; padding:14px 0 6px}
+  .compare thead th{color:var(--muted); font-size:.82rem}
+  .compare td,.compare thead th:not(:first-child){width:92px}
+  .not-card{padding:28px 26px}
+  .not-card h3{font-size:1.15rem; margin-bottom:14px}
+  .not-card ul{margin:0; padding-left:18px; color:var(--muted); font-size:.94rem}
+  .not-card li{margin-bottom:10px}
+  .not-card li strong{color:var(--text)}
+  .not-card p{margin:16px 0 0; color:var(--muted); font-size:.94rem}
+  .checked{text-align:center; color:var(--muted); font-size:.85rem; margin:22px 0 0}
+  .guide-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  @media (max-width:900px){.guide-grid{grid-template-columns:1fr}}
+  .guide{display:block; padding:28px 24px}
+  .guide h3{font-size:1.1rem; margin-bottom:8px}
+  .guide p{margin:0; color:var(--muted); font-size:.93rem}
+
   /* ---------- faq ---------- */
   .faq{max-width:760px; margin:0 auto}
   details{background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:18px 22px; margin-bottom:12px}
@@ -314,10 +344,11 @@
 
   footer{padding:60px 0 40px; border-top:1px solid var(--border)}
   .foot-grid{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px}
-  .foot-links{display:flex; gap:26px; color:var(--muted); font-size:.9rem}
+  .foot-links{display:flex; flex-wrap:wrap; gap:12px 26px; color:var(--muted); font-size:.9rem}
   .foot-links a:hover{color:var(--text)}
   .foot-copy{color:var(--muted-2); font-size:.85rem}
 </style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -327,7 +358,7 @@
       "@id": "https://debtbooktracker.com/#website",
       "url": "https://debtbooktracker.com/",
       "name": "Debt Book",
-      "description": "Private debt, loan and IOU tracker for iPhone.",
+      "description": "Debt, loan and IOU tracker for iPhone and iPad.",
       "inLanguage": "en",
       "publisher": { "@id": "https://debtbooktracker.com/#person" }
     },
@@ -342,8 +373,8 @@
       "@type": "WebPage",
       "@id": "https://debtbooktracker.com/#webpage",
       "url": "https://debtbooktracker.com/",
-      "name": "Debt Tracker & IOU App for iPhone | Debt Book",
-      "description": "Track money you lend or borrow with Debt Book, a private debt and IOU tracker for iPhone. Manage payments, interest, books, and iCloud backup.",
+      "name": "Debt Tracker & IOU App for iPhone and iPad | Debt Book",
+      "description": "Debt Book tracks money you lend and borrow, person by person: partial payments, interest and reminder messages. Free plan, no account, works offline. iPhone and iPad.",
       "isPartOf": { "@id": "https://debtbooktracker.com/#website" },
       "primaryImageOfPage": "https://debtbooktracker.com/screenshots-v2/dashboard.jpg",
       "about": { "@id": "https://debtbooktracker.com/#app" },
@@ -352,37 +383,41 @@
     {
       "@type": "MobileApplication",
       "@id": "https://debtbooktracker.com/#app",
-      "name": "Debt Book - Loan & IOU Tracker",
-      "alternateName": "Debt Book",
-      "operatingSystem": "iOS 17.0 or later",
+      "name": "Debt Book",
+      "alternateName": ["Debt Book - IOU & Loan Tracker", "Debt Book - Loan & IOU Tracker"],
+      "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
       "applicationCategory": "FinanceApplication",
       "applicationSubCategory": "Personal Finance",
-      "description": "Track money you lend and borrow with automatic interest, separate books, payment tracking, PDF statements and PIN lock. Private and on-device.",
+      "description": "Records money lent to and borrowed from friends, family and customers: partial payments, simple or compound interest, reminder messages and separate books. It does not lend money, move money or connect to a bank.",
       "url": "https://debtbooktracker.com/",
       "installUrl": "https://apps.apple.com/app/id6771255586",
       "downloadUrl": "https://apps.apple.com/app/id6771255586",
       "image": "https://debtbooktracker.com/app-icon-v2.png",
-      "inLanguage": ["en", "bn"],
+      "inLanguage": ["en", "bn", "es", "ar", "fr"],
       "isFamilyFriendly": true,
       "author": { "@id": "https://debtbooktracker.com/#person" },
       "publisher": { "@id": "https://debtbooktracker.com/#person" },
       "screenshot": [
         "https://debtbooktracker.com/screenshots-v2/dashboard.jpg",
         "https://debtbooktracker.com/screenshots-v2/add-transaction.jpg",
+        "https://debtbooktracker.com/screenshots-v2/details.jpg",
         "https://debtbooktracker.com/screenshots-v2/books.jpg",
         "https://debtbooktracker.com/screenshots-v2/search.jpg",
         "https://debtbooktracker.com/screenshots-v2/pin.jpg"
       ],
       "featureList": [
-        "Track money lent and borrowed per person",
-        "Automatic simple or compound interest",
-        "Unlimited separate books for personal and business",
-        "Payment and partial-payment tracking",
-        "Search people, books and transactions with date filters",
-        "PIN lock and auto-lock",
-        "PDF statements and data export/import",
-        "Optional private iCloud backup",
-        "Works fully offline with no account"
+        "Money lent and borrowed, with a net balance per person",
+        "Partial payments, with unlimited payments on every plan",
+        "Simple or compound interest by day, week, month or year",
+        "Payment reminder messages in five tones, sent by you",
+        "Up to 10 photos per entry",
+        "Search people, books and transactions, with a date filter",
+        "Works offline with no account and no ads",
+        "Debt Book Pro: due-date reminders",
+        "Debt Book Pro: PIN lock with Face ID or Touch ID",
+        "Debt Book Pro: backup to and restore from your own iCloud",
+        "Debt Book Pro: PDF statements, data export and import",
+        "Debt Book Pro: unlimited books, people and transactions"
       ],
       "offers": {
         "@type": "AggregateOffer",
@@ -391,10 +426,10 @@
         "highPrice": "29.99",
         "priceCurrency": "USD",
         "offers": [
-          { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "Up to two books, on-device tracking with interest and payments.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Debt Book Pro Monthly", "price": "1.99", "priceCurrency": "USD", "description": "Unlimited books, cloud backup, PDF statements. Billed monthly with a 1-week free trial.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Debt Book Pro Yearly", "price": "9.99", "priceCurrency": "USD", "description": "All Pro features billed annually, saving 58% versus monthly.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Debt Book Pro Lifetime", "price": "29.99", "priceCurrency": "USD", "description": "One-time purchase, all Pro features forever with no renewal.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" }
+          { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "2 books, 5 people per book and 10 transactions per person. Unlimited payments and interest.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Debt Book Pro Monthly", "price": "1.99", "priceCurrency": "USD", "description": "All Pro features. Renews monthly. 1-week free trial for new subscribers.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Debt Book Pro Yearly", "price": "9.99", "priceCurrency": "USD", "description": "All Pro features. Renews yearly. Costs 58% less than twelve monthly payments.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Debt Book Pro Lifetime", "price": "29.99", "priceCurrency": "USD", "description": "All Pro features. One-time purchase, no renewal.", "url": "https://apps.apple.com/app/id6771255586", "availability": "https://schema.org/InStock" }
         ]
       }
     }
@@ -409,11 +444,14 @@
   "isPartOf": { "@id": "https://debtbooktracker.com/#webpage" },
   "inLanguage": "en",
   "mainEntity": [
-    { "@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": { "@type": "Answer", "text": "Everything is stored on your device. There is no account and no server. Optional iCloud backup stays in your own private iCloud." } },
-    { "@type": "Question", "name": "How does interest work?", "acceptedAnswer": { "@type": "Answer", "text": "Choose simple or compound interest with any rate and period. It recalculates automatically as you record payments." } },
-    { "@type": "Question", "name": "What do I get with Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Cloud backup, PDF export, data export/import, App Lock (PIN), and unlimited books." } },
-    { "@type": "Question", "name": "Do I need an account?", "acceptedAnswer": { "@type": "Answer", "text": "No. Debt Book works without any sign-up or login." } },
-    { "@type": "Question", "name": "I forgot my PIN — what now?", "acceptedAnswer": { "@type": "Answer", "text": "For security the PIN cannot be recovered. Reinstalling resets the lock but clears local data — restore from your backup afterwards." } }
+    { "@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": { "@type": "Answer", "text": "Your records are stored on your device. There is no account, and we run no server that holds them. With Debt Book Pro you can back them up to your own private iCloud, which we cannot read. The app sends usage and crash data, never names, amounts or notes." } },
+    { "@type": "Question", "name": "How does interest work?", "acceptedAnswer": { "@type": "Answer", "text": "Choose simple or compound interest and a rate by day, week, month or year. Debt Book adds it for each full period on the part not yet repaid, and works it out again whenever you record a payment." } },
+    { "@type": "Question", "name": "What is free and what do I get with Pro?", "acceptedAnswer": { "@type": "Answer", "text": "The free plan includes 2 books, 5 people per book and 10 transactions per person, with unlimited payments and interest. Debt Book Pro removes those limits and adds due-date reminders, PIN lock with Face ID or Touch ID, iCloud backup and restore, PDF statements, and data export and import." } },
+    { "@type": "Question", "name": "What happens if I stop paying for Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Nothing is deleted. You can still open your records and record payments. The free limits apply again when you add new books, people or transactions." } },
+    { "@type": "Question", "name": "Do I need an account?", "acceptedAnswer": { "@type": "Answer", "text": "No. Debt Book works right after you install it, with no sign-up and no login." } },
+    { "@type": "Question", "name": "Does Debt Book work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Only purchases and iCloud backup need a connection." } },
+    { "@type": "Question", "name": "Is Debt Book a loan app?", "acceptedAnswer": { "@type": "Answer", "text": "No. It does not lend money, move money or connect to your bank. It keeps a record of money you lent to or borrowed from other people." } },
+    { "@type": "Question", "name": "I forgot my PIN. What now?", "acceptedAnswer": { "@type": "Answer", "text": "The PIN cannot be recovered, so do not delete the app first. Deleting it removes the records on that device, and a backup made while the PIN was on brings the same PIN back. If you turned on Face ID or Touch ID, unlock with that. Otherwise email us from the support page." } }
   ]
 }
 </script>
@@ -433,7 +471,9 @@
     <div class="nav-links">
       <a href="#features">Features</a>
       <a href="#for-you">Who it's for</a>
+      <a href="#facts">Facts</a>
       <a href="#pricing">Pricing</a>
+      <a href="#guides">Guides</a>
       <a href="#faq">FAQ</a>
     </div>
     <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
@@ -447,8 +487,8 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <span class="eyebrow"><span class="dot"></span> Now on the App Store</span>
-      <h1>Private <span class="accent">debt &amp; IOU</span><span class="headline-line">tracker for iPhone</span></h1>
-      <p class="lead">Know who owes what at a glance. Track money lent or borrowed, automatic interest, and every payment — privately on your iPhone.</p>
+      <h1>Private <span class="accent">debt &amp; IOU</span><span class="headline-line">tracker for iPhone and iPad</span></h1>
+      <p class="lead">Know who owes you, who you owe, and what is left after every payment. Debt Book records money lent and borrowed, person by person, and works out the interest.</p>
       <div class="hero-cta">
         <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
           <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="153" height="52" />
@@ -457,9 +497,9 @@
         <a class="hero-link" href="#features">Explore the features <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="hero-proof" aria-label="Debt Book privacy and convenience benefits">
-        <div class="proof-item"><span class="proof-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></span><span class="proof-copy"><strong>Private by default</strong><small>Stored on your device</small></span></div>
+        <div class="proof-item"><span class="proof-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></span><span class="proof-copy"><strong>Private records</strong><small>Stored on your device</small></span></div>
         <div class="proof-item"><span class="proof-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="proof-copy"><strong>No account</strong><small>Start immediately</small></span></div>
-        <div class="proof-item"><span class="proof-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.93 4.93a10 10 0 1014.14 14.14M8.53 8.53A5 5 0 0015.47 15.47M2 2l20 20"/></svg></span><span class="proof-copy"><strong>Works offline</strong><small>No ads, ever</small></span></div>
+        <div class="proof-item"><span class="proof-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.93 4.93a10 10 0 1014.14 14.14M8.53 8.53A5 5 0 0015.47 15.47M2 2l20 20"/></svg></span><span class="proof-copy"><strong>Works offline</strong><small>No ads</small></span></div>
       </div>
     </div>
 
@@ -474,11 +514,11 @@
       </div>
       <div class="float-chip chip-1">
         <div class="chip-ico" style="background:rgba(52,211,153,.15)">✅</div>
-        Interest auto-calculated
+        Interest worked out for you
       </div>
       <div class="float-chip chip-2">
-        <div class="chip-ico" style="background:rgba(255,193,7,.15)">🔒</div>
-        PIN protected
+        <div class="chip-ico" style="background:rgba(255,193,7,.15)">💬</div>
+        Reminder written for you
       </div>
     </div>
   </div>
@@ -501,7 +541,7 @@
       <div class="card persona reveal">
         <div class="ico">🏪</div>
         <h3>Shopkeepers</h3>
-        <p>Replace the paper khata / udhar book. Keep customer credit organized per person, per book.</p>
+        <p>Replace the paper khata / udhar book. The free plan holds 5 customers per book; Pro has no limit.</p>
       </div>
       <div class="card persona reveal">
         <div class="ico">💼</div>
@@ -511,7 +551,7 @@
       <div class="card persona reveal">
         <div class="ico">🏠</div>
         <h3>Roommates &amp; Small Business</h3>
-        <p>Split rent and bills, or run a separate ledger for business loans — kept apart from personal.</p>
+        <p>Record what a roommate still owes you, or keep business loans in a book of their own. Debt Book does not split bills.</p>
       </div>
     </div>
   </div>
@@ -522,17 +562,17 @@
     <div class="section-head reveal">
       <span class="eyebrow"><span class="dot"></span> Inside the app</span>
       <h2>Everything a debt tracker needs, nothing it doesn't</h2>
-      <p>Four core ideas power Debt Book — each one designed to remove a specific headache of tracking money by hand.</p>
+      <p>Five jobs a notebook or spreadsheet does badly, and how Debt Book does them.</p>
     </div>
 
     <div class="feature-row reveal">
       <div class="feature-text">
         <div class="num">01 — INTEREST</div>
-        <h3>Interest calculates itself</h3>
-        <p>Set a simple or compound rate — daily, weekly, monthly, or yearly — and Debt Book recalculates the accrued interest automatically every time a payment comes in.</p>
+        <h3>Interest, worked out after every payment</h3>
+        <p>Set a simple or compound rate by day, week, month or year. Each time you record a partial payment, Debt Book works the interest out again on what is still owed. <a class="text-link" href="loan-interest-partial-payments.html">See a worked example</a></p>
         <ul class="feature-list">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Simple or compound interest</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Any period: daily to yearly</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>By day, week, month or year</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Recalculates on every payment</li>
         </ul>
       </div>
@@ -541,11 +581,25 @@
 
     <div class="feature-row rev reveal">
       <div class="feature-text">
-        <div class="num">02 — ORGANIZATION</div>
-        <h3>Personal &amp; business, kept separate</h3>
-        <p>Create unlimited books to split personal, family, and business ledgers. Each book keeps its own people, transactions, and totals — nothing gets mixed up.</p>
+        <div class="num">02 — PAYMENTS &amp; REMINDERS</div>
+        <h3>Record what came back, ask for the rest</h3>
+        <p>Every loan keeps a dated list of what was lent, paid and added. When it is time to ask, Debt Book writes the message with the amount still due. You read it, change it if you like, and send it yourself. <a class="text-link" href="payment-reminder-messages.html">Read the five messages</a></p>
         <ul class="feature-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Unlimited books with Pro</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Partial or full payments, unlimited on every plan</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Reminder messages in five tones, free</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Up to 10 photos per entry for receipts</li>
+        </ul>
+      </div>
+      <div class="mini-phone"><div class="screen"><picture><source srcset="screenshots-v2/details.webp" type="image/webp" /><img src="screenshots-v2/details.jpg" alt="A loan in Debt Book showing the amount collected, the amount remaining, the interest and the payment history" width="640" height="1390" loading="lazy" decoding="async" /></picture></div></div>
+    </div>
+
+    <div class="feature-row reveal">
+      <div class="feature-text">
+        <div class="num">03 — ORGANIZATION</div>
+        <h3>Personal &amp; business, kept separate</h3>
+        <p>A book is a separate ledger with its own people, transactions and totals. Keep one for family and one for work, and nothing gets mixed up.</p>
+        <ul class="feature-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>2 books free, unlimited with Pro</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Switch books in one tap</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Per-book lent/borrowed totals</li>
         </ul>
@@ -553,13 +607,13 @@
       <div class="mini-phone"><div class="screen"><picture><source srcset="screenshots-v2/books.webp" type="image/webp" /><img src="screenshots-v2/books.jpg" alt="Separate personal and business debt books in Debt Book for iPhone" width="640" height="1390" loading="lazy" decoding="async" /></picture></div></div>
     </div>
 
-    <div class="feature-row reveal">
+    <div class="feature-row rev reveal">
       <div class="feature-text">
-        <div class="num">03 — SEARCH</div>
+        <div class="num">04 — SEARCH</div>
         <h3>Find anything, instantly</h3>
-        <p>Search across people, transactions, and books at once. Filter by date range to pull up exactly the record you need in seconds.</p>
+        <p>Search across people, transactions, and books at once. Add a date range to narrow it down.</p>
         <ul class="feature-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Search people, books &amp; amounts</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>People, books and descriptions</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Date-range filtering</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Results as you type</li>
         </ul>
@@ -567,19 +621,59 @@
       <div class="mini-phone"><div class="screen"><picture><source srcset="screenshots-v2/search.webp" type="image/webp" /><img src="screenshots-v2/search.jpg" alt="Searching people, books and debt payments by name and date range" width="640" height="1390" loading="lazy" decoding="async" /></picture></div></div>
     </div>
 
-    <div class="feature-row rev reveal">
+    <div class="feature-row reveal">
       <div class="feature-text">
-        <div class="num">04 — PRIVACY</div>
-        <h3>Locked down, by default</h3>
-        <p>Everything is stored on your device using SwiftData — there is no account and no server. Add a PIN and auto-lock to keep the app closed to anyone else, even if they pick up your phone.</p>
+        <div class="num">05 — PRIVACY</div>
+        <h3>Your records stay with you</h3>
+        <p>Names, amounts, notes and photos are stored on your device. There is no account, and we run no server that holds them. With Pro you can add a PIN, so the app locks each time you leave it.</p>
         <ul class="feature-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>PIN lock + auto-lock</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>PIN lock with Face ID or Touch ID (Pro)</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>No account, no sign-up</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Optional backup to your own iCloud</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Backup to your own iCloud (Pro)</li>
         </ul>
       </div>
       <div class="mini-phone"><div class="screen"><picture><source srcset="screenshots-v2/pin.webp" type="image/webp" /><img src="screenshots-v2/pin.jpg" alt="PIN lock screen protecting private debt records in Debt Book" width="640" height="1390" loading="lazy" decoding="async" /></picture></div></div>
     </div>
+  </div>
+</section>
+
+<section id="facts">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span> The facts</span>
+      <h2>Debt Book at a glance</h2>
+      <p>Debt Book is an iPhone and iPad app that records money you lend to and borrow from people you know. It never lends money, moves money or connects to a bank.</p>
+    </div>
+
+    <div class="facts-grid reveal">
+      <div class="card table-card">
+        <table class="facts">
+          <tbody>
+            <tr><th scope="row">Works on</th><td>iPhone and iPad with iOS or iPadOS 17 or later. No Android or web version.</td></tr>
+            <tr><th scope="row">Price</th><td>Free plan. Debt Book Pro is $1.99 a month, $9.99 a year or $29.99 once (US prices).</td></tr>
+            <tr><th scope="row">Account</th><td>None needed. No ads.</td></tr>
+            <tr><th scope="row">Offline</th><td>Yes. Only purchases and iCloud backup need a connection.</td></tr>
+            <tr><th scope="row">Interest</th><td>Simple or compound, by day, week, month or year.</td></tr>
+            <tr><th scope="row">Currency</th><td>One for the whole app: USD, EUR, GBP, INR, BDT, JPY or SAR.</td></tr>
+            <tr><th scope="row">Languages</th><td>English, Bengali, Spanish, Arabic and French.</td></tr>
+            <tr><th scope="row">Your records</th><td>On your device, and in your own iCloud if you use Pro backup. The app sends usage and crash data, never names, amounts or notes. See the <a class="text-link" href="privacy-policy.html">privacy policy</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card not-card">
+        <h3>Choose something else if you need</h3>
+        <ul>
+          <li><strong>Bill splitting</strong> for a trip or a shared home. Debt Book records who owes what; it does not divide a bill.</li>
+          <li><strong>A ledger the other person can open.</strong> Debt Book is your own record. You share a message or a PDF, not live access.</li>
+          <li><strong>A different currency for each loan.</strong> Debt Book uses one currency at a time.</li>
+          <li><strong>A credit card or bank loan payoff plan.</strong> Debt Book is for money between people.</li>
+          <li><strong>A loan.</strong> Debt Book is not a lender.</li>
+        </ul>
+        <p>Debt Book is made for <a class="text-link" href="track-money-lent.html">keeping track of money you lent to friends and family</a>, above all when they pay it back in parts.</p>
+      </div>
+    </div>
+    <p class="checked reveal">Checked against Debt Book 1.0.35 on December 12, 2026.</p>
   </div>
 </section>
 
@@ -588,34 +682,34 @@
     <div class="section-head reveal">
       <span class="eyebrow"><span class="dot"></span> Simple pricing</span>
       <h2>Free to start. Upgrade when you need more.</h2>
-      <p>The free tier covers up to two books. Debt Book Pro unlocks unlimited books, cloud backup, PDF statements, and data export — pick whichever plan fits.</p>
+      <p>The free plan includes 2 books, 5 people per book and 10 transactions per person, with unlimited payments and interest. Monthly, Yearly and Lifetime all unlock the same Debt Book Pro.</p>
     </div>
 
     <div class="pricing-grid">
       <div class="card price-card reveal">
         <h3>Monthly</h3>
-        <div class="sub">Billed every month</div>
+        <div class="sub">Renews every month</div>
         <div class="amt">$1.99</div>
         <div class="per">per month</div>
-        <div class="note">1-week free trial included</div>
+        <div class="note">1-week free trial for new subscribers</div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Unlimited books</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cloud backup &amp; sync</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>PDF statements</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>All Pro features</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cancel any time in your Apple Account</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cancel during the trial and pay nothing</li>
         </ul>
       </div>
 
       <div class="card price-card pop reveal">
-        <span class="badge-pop">MOST POPULAR</span>
+        <span class="badge-pop">SAVE 58%</span>
         <h3>Yearly</h3>
-        <div class="sub">Billed annually · save 58%</div>
+        <div class="sub">Renews every year</div>
         <div class="amt">$9.99</div>
-        <div class="per">per year · ~$0.83/mo</div>
-        <div class="note">Best value for regular use</div>
+        <div class="per">per year · about $0.83 a month</div>
+        <div class="note">Compared with twelve monthly payments</div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Monthly</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>PIN &amp; password lock</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Export &amp; import data</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>All Pro features</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cancel any time in your Apple Account</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>No free trial on this plan</li>
         </ul>
       </div>
 
@@ -624,13 +718,59 @@
         <div class="sub">One-time purchase</div>
         <div class="amt">$29.99</div>
         <div class="per">pay once</div>
-        <div class="note">No renewal, ever</div>
+        <div class="note">Does not renew</div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Everything, forever</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>All Pro features</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>One payment</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>No subscription to manage</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>One payment, done</li>
         </ul>
       </div>
+    </div>
+
+    <div class="card table-card compare reveal">
+      <table>
+        <caption>What is free and what is Pro</caption>
+        <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Books</th><td>2</td><td>Unlimited</td></tr>
+          <tr><th scope="row">People in each book</th><td>5</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Transactions for each person</th><td>10</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Payments on a loan</th><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Simple and compound interest</th><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Reminder messages you send</th><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Photos, search and analysis</th><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Due-date reminders to you</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">PIN lock, Face ID and Touch ID</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">iCloud backup and restore</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">PDF statements</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">Export and import a file</th><td>No</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="checked reveal">US App Store prices, checked on December 12, 2026. Other countries may differ. If Pro ends, nothing is deleted.</p>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Guides</span>
+      <h2>Lending to people you know</h2>
+      <p>Useful with or without the app.</p>
+    </div>
+    <div class="guide-grid">
+      <a class="card guide reveal" href="track-money-lent.html">
+        <h3>How to keep track of money you lent</h3>
+        <p>What to write down, and when a notebook, a spreadsheet, a bill splitter or a loan app is the right tool.</p>
+      </a>
+      <a class="card guide reveal" href="loan-interest-partial-payments.html">
+        <h3>Interest on a loan repaid in parts</h3>
+        <p>A $2,000 family loan at 1% a month, worked out payment by payment.</p>
+      </a>
+      <a class="card guide reveal" href="payment-reminder-messages.html">
+        <h3>How to ask a friend to pay you back</h3>
+        <p>Five messages to copy, from gentle to firm, and when each one fits.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -644,23 +784,35 @@
     <div class="faq reveal">
       <details open>
         <summary>Where is my data stored?</summary>
-        <p>On your device only, using SwiftData. There's no account and no server. If you turn on iCloud backup (Pro), it syncs to your own private iCloud — we never receive it.</p>
+        <p>Your records are stored on your device. There is no account, and we run no server that holds them. With Debt Book Pro you can back them up to your own private iCloud, which we cannot read. The app sends usage and crash data, never names, amounts or notes.</p>
       </details>
       <details>
         <summary>How does interest work?</summary>
-        <p>Add a rate and period when creating a transaction — simple or compound. It recalculates automatically every time you record a payment.</p>
+        <p>Choose simple or compound interest and a rate by day, week, month or year. Debt Book adds it for each full period on the part not yet repaid, and works it out again whenever you record a payment.</p>
       </details>
       <details>
-        <summary>What do I get with Pro?</summary>
-        <p>Unlimited books, cloud backup &amp; sync, PDF statements, and data export/import. The free tier includes up to two books, so you can try the app fully before upgrading.</p>
+        <summary>What is free and what do I get with Pro?</summary>
+        <p>The free plan includes 2 books, 5 people per book and 10 transactions per person, with unlimited payments and interest. Debt Book Pro removes those limits and adds due-date reminders, PIN lock with Face ID or Touch ID, iCloud backup and restore, PDF statements, and data export and import.</p>
+      </details>
+      <details>
+        <summary>What happens if I stop paying for Pro?</summary>
+        <p>Nothing is deleted. You can still open your records and record payments. The free limits apply again when you add new books, people or transactions.</p>
       </details>
       <details>
         <summary>Do I need an account?</summary>
-        <p>No. Debt Book works immediately after install — no sign-up, no login. A profile name is optional and only used to label your own PDF statements.</p>
+        <p>No. Debt Book works right after you install it, with no sign-up and no login.</p>
       </details>
       <details>
-        <summary>I forgot my PIN — what now?</summary>
-        <p>For security, PINs can't be recovered. Reinstalling clears the lock but also local data — restore from your iCloud backup or exported file afterward.</p>
+        <summary>Does Debt Book work offline?</summary>
+        <p>Yes. Only purchases and iCloud backup need a connection.</p>
+      </details>
+      <details>
+        <summary>Is Debt Book a loan app?</summary>
+        <p>No. It does not lend money, move money or connect to your bank. It keeps a record of money you lent to or borrowed from other people.</p>
+      </details>
+      <details>
+        <summary>I forgot my PIN. What now?</summary>
+        <p>The PIN cannot be recovered, so do not delete the app first. Deleting it removes the records on that device, and a backup made while the PIN was on brings the same PIN back. If you turned on Face ID or Touch ID, unlock with that. Otherwise email us from the support page.</p>
       </details>
     </div>
   </div>
@@ -671,18 +823,18 @@
     <div class="cta-band reveal">
       <div class="cta-copy">
         <span class="eyebrow"><span class="dot"></span> Ready when you are</span>
-        <h2>Start tracking debts in under a minute</h2>
+        <h2>Write down the first loan today</h2>
         <p>Replace scattered notes and awkward reminders with one clear, private record of every amount and payment.</p>
         <div class="cta-promises">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Free to download</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No sign-up</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Your data stays private</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Records stay on your device</span>
         </div>
       </div>
       <div class="download-card">
         <div class="download-app">
           <picture><source srcset="app-icon-v2.webp" type="image/webp" /><img src="app-icon-v2.png" alt="" width="48" height="48" loading="lazy" decoding="async" /></picture>
-          <span class="download-app-copy"><strong>Debt Book</strong><span>Private debt &amp; IOU tracker</span></span>
+          <span class="download-app-copy"><strong>Debt Book</strong><span>Debt &amp; IOU tracker</span></span>
         </div>
         <div class="download-main">
           <a class="qr-card" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Scan the QR code to open Debt Book on the App Store">
@@ -690,7 +842,7 @@
           </a>
           <div class="scan-copy">
             <span class="scan-label">Scan with your camera</span>
-            <strong>Open it on your iPhone</strong>
+            <strong>Open it on iPhone or iPad</strong>
             <small>Or use the App Store button</small>
             <a class="store-badge" href="https://apps.apple.com/app/id6771255586" target="_blank" rel="noopener" aria-label="Download Debt Book on the App Store">
               <img class="badge-dark" src="app-store-badge-black.svg" alt="Download on the App Store" width="126" height="43" />
@@ -707,6 +859,9 @@
   <div class="wrap foot-grid">
     <div class="brand"><picture><source srcset="app-icon-v2.webp" type="image/webp" /><img src="app-icon-v2.png" alt="Debt Book app icon" width="32" height="32" loading="lazy" decoding="async" /></picture> Debt Book</div>
     <div class="foot-links">
+      <a href="track-money-lent.html">Track money lent</a>
+      <a href="loan-interest-partial-payments.html">Loan interest</a>
+      <a href="payment-reminder-messages.html">Reminder messages</a>
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="support.html">Support &amp; FAQ</a>
       <a href="mailto:shahanulhaqueshawon@gmail.com">Contact</a>
