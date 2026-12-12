@@ -7,7 +7,7 @@ description: Privacy Policy for the Debt Book iOS app
 
 **App:** Debt Book
 **Developer:** Shahanul Haque
-**Effective date:** August 29, 2026
+**Effective date:** December 12, 2026
 **Contact:** [shahanulhaqueshawon@gmail.com](mailto:shahanulhaqueshawon@gmail.com)
 
 Debt Book ("the App", "we", "us") is a personal loan and debt tracker for iOS. This policy explains what data the App handles and how it is protected. **We do not operate an application backend and we do not receive, sell, or share your debt records or contacts.** Your records are stored locally on your device and, if you explicitly use Cloud Backup, in your own private iCloud account.
@@ -87,24 +87,24 @@ Manage or cancel your subscription anytime in **iOS Settings → Apple ID → Su
 ## 7. Security
 
 - Optional **PIN lock** and **auto-lock** protect access to the App.
-- Your PIN is stored only as a **SHA-256 hash** on your device — the raw PIN is never stored.
+- Your PIN is stored only as a **SHA-256 hash**, on your device and in any backup or export you make. The raw PIN is never stored.
 - Because your data lives on your device (and in your own iCloud), its security also depends on your device passcode and Apple ID security.
 
 ---
 
 ## 8. Analytics & Advertising Measurement
 
-The App records a small, fixed set of **anonymous usage events** so we can see which features people actually use, where they get stuck, and whether an update made things better. They are sent to [Amplitude](https://amplitude.com/privacy) and [Google Firebase Analytics](https://firebase.google.com/support/privacy).
+The App records a fixed set of **anonymous usage events** so we can see which features people actually use, where they get stuck, and whether an update made things better. They are sent to [Amplitude](https://amplitude.com/privacy), [Google Firebase Analytics](https://firebase.google.com/support/privacy) and [AppsFlyer](https://www.appsflyer.com/legal/services-privacy-policy/).
 
-**The complete list of events:** app opened; onboarding started and completed; book created; person added; transaction created; partial payment added; transaction paid off; interest calculated; PDF exported; PIN enabled; iCloud backup enabled; paywall viewed; purchase started; purchase completed. App launches and session starts are recorded automatically.
+**The events cover:** opening the App and onboarding; creating, changing, deleting and paying off books, people, loans and payments; interest being calculated; payment reminder messages being opened, copied or shared; due-date reminders being set; PDF statements being created and shared; photos being rotated; a search being made; use of the calendar and the menu; turning the PIN, Face ID or Touch ID on or off, and unlocking; changing language, currency or theme; answering the notification prompt and opening a notification; backup, restore, export, import and clearing data; reaching a limit of the free plan; viewing plans, buying, restoring or losing Pro; and the App asking for a rating. App launches and session starts are recorded automatically.
 
-An event may carry **structural details only** — whether a transaction was a lend or a borrow, whether it had interest or a due date, how many books exist, the subscription product identifier and its price, and whether you are on the free or paid plan.
+An event may carry **structural details only** — whether a transaction was a lend or a borrow; whether it had interest, a due date, a photo or a note; how many books or search results there were; the language, currency, theme, PDF template or reminder tone chosen; an error code; the subscription product identifier and its price; and whether you are on the free or paid plan.
 
-**Never sent, in any event:** the name, phone number or email of anyone in your books; any amount lent, borrowed, paid or owed; interest figures; note text; photos; PDF contents; or your own profile details. The analytics services cannot see your ledger.
+**Never sent, in any event:** the name, phone number or email of anyone in your books; any amount lent, borrowed, paid or owed; interest figures; note text; what you typed in search; photos; PDF contents; or your own profile details. The analytics services cannot see your ledger.
 
 ### Advertising identifier & the tracking prompt
 
-We advertise the App. To learn which advertisement led to an install, Firebase can share your device's **advertising identifier (IDFA)** with Google Ads, where it is matched against advertisements you were shown. Under Apple's rules this is *tracking*, so:
+We advertise the App. To learn which advertisement led to an install, Firebase can share your device's **advertising identifier (IDFA)** with Google Ads, where it is matched against advertisements you were shown. **AppsFlyer**, an install measurement service, receives a report that the App was installed and opened, the same usage events, and — only if you allow tracking — the same advertising identifier. Under Apple's rules this is *tracking*, so:
 
 - iOS asks your permission first, through the standard **App Tracking Transparency** prompt.
 - **If you decline**, no advertising identifier is read, and iOS additionally blocks the App's analytics traffic to Google's measurement endpoint. The App works exactly the same either way.
@@ -143,7 +143,7 @@ The developer does **not** receive or have access to:
 - Your own profile details — name, email, phone or photo
 - Your contacts
 - Your photos, or any PDF statement you generate
-- Your PIN (only a one-way SHA-256 hash is stored on your device, never sent anywhere)
+- Your PIN (only a one-way SHA-256 hash is stored, on your device and in any backup or export you make)
 - Your location
 - Any data on a server operated by us (we have none)
 
@@ -177,6 +177,7 @@ You are in full control of your data:
 | RevenueCat | Subscription validation | Subscription-related identifiers, purchase/entitlement information, and associated technical information |
 | [Amplitude](https://amplitude.com/privacy) | Product analytics | Anonymous event names and properties, a generated device identifier, app version, device model and OS version |
 | [Google — Firebase Analytics & Crashlytics](https://firebase.google.com/support/privacy) | Product analytics, advertising measurement, crash reporting | The same anonymous events, crash logs and diagnostics, and — only if you allow tracking — your device's advertising identifier |
+| [AppsFlyer](https://www.appsflyer.com/legal/services-privacy-policy/) | Measuring which advertisement or link led to an install | The same anonymous events, a generated installation identifier, device model and OS version, and — only if you allow tracking — your device's advertising identifier |
 | [Google — Firebase Cloud Messaging](https://firebase.google.com/support/privacy) | Push notifications | A push token issued to your installation |
 
 None of these services receive your debt records, the people in your books, or your notes. No advertising network runs inside the App.

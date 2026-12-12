@@ -166,7 +166,7 @@
   <div class="meta">
     <span><b>App</b> · Debt Book</span>
     <span><b>Developer</b> · Shahanul Haque</span>
-    <span><b>Effective</b> · August 29, 2026</span>
+    <span><b>Effective</b> · December 12, 2026</span>
     <span><b>Contact</b> · <a href="mailto:shahanulhaqueshawon@gmail.com">shahanulhaqueshawon@gmail.com</a></span>
   </div>
 
@@ -265,7 +265,7 @@
     <div class="panel">
       <ul>
         <li>Optional <strong>PIN lock</strong> and <strong>auto-lock</strong> protect access to the App.</li>
-        <li>Your PIN is stored only as a <strong>SHA-256 hash</strong> on your device — the raw PIN is never stored.</li>
+        <li>Your PIN is stored only as a <strong>SHA-256 hash</strong>, on your device and in any backup or export you make. The raw PIN is never stored.</li>
         <li>Because your data lives on your device (and in your own iCloud), its security also depends on your device passcode and Apple ID security.</li>
       </ul>
     </div>
@@ -274,12 +274,12 @@
   <section>
     <h2><span class="num">8</span> Analytics &amp; Advertising Measurement</h2>
     <div class="panel">
-      <p>The App records a small, fixed set of <strong>anonymous usage events</strong> so we can see which features people actually use, where they get stuck, and whether an update made things better. These are sent to <a href="https://amplitude.com/privacy">Amplitude</a> and to <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics</a>.</p>
-      <p><strong>The complete list of events is:</strong> app opened; onboarding started and completed; book created; person added; transaction created; partial payment added; transaction paid off; interest calculated; PDF exported; PIN enabled; iCloud backup enabled; paywall viewed; purchase started; purchase completed. The App also records app launches and session starts automatically.</p>
-      <p>An event may carry <strong>structural details only</strong> — whether a transaction was a lend or a borrow, whether it had interest or a due date, how many books exist, the subscription product identifier and its price, and whether you are on the free or paid plan.</p>
-      <div class="callout"><strong>What is never sent, in any event:</strong> the name, phone number or email of anyone in your books; any amount lent, borrowed, paid or owed; interest figures; note text; photos; PDF contents; or your own profile details. The analytics services cannot see your ledger.</div>
+      <p>The App records a fixed set of <strong>anonymous usage events</strong> so we can see which features people actually use, where they get stuck, and whether an update made things better. These are sent to <a href="https://amplitude.com/privacy">Amplitude</a>, to <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics</a> and to <a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer</a>.</p>
+      <p><strong>The events cover:</strong> opening the App and onboarding; creating, changing, deleting and paying off books, people, loans and payments; interest being calculated; payment reminder messages being opened, copied or shared; due-date reminders being set; PDF statements being created and shared; photos being rotated; a search being made; use of the calendar and the menu; turning the PIN, Face ID or Touch ID on or off, and unlocking; changing language, currency or theme; answering the notification prompt and opening a notification; backup, restore, export, import and clearing data; reaching a limit of the free plan; viewing plans, buying, restoring or losing Pro; and the App asking for a rating. App launches and session starts are recorded automatically.</p>
+      <p>An event may carry <strong>structural details only</strong> — whether a transaction was a lend or a borrow; whether it had interest, a due date, a photo or a note; how many books or search results there were; the language, currency, theme, PDF template or reminder tone chosen; an error code; the subscription product identifier and its price; and whether you are on the free or paid plan.</p>
+      <div class="callout"><strong>What is never sent, in any event:</strong> the name, phone number or email of anyone in your books; any amount lent, borrowed, paid or owed; interest figures; note text; what you typed in search; photos; PDF contents; or your own profile details. The analytics services cannot see your ledger.</div>
       <h3 style="margin-top:22px;">Advertising identifier &amp; the tracking prompt</h3>
-      <p>We advertise the App. To learn which advertisement led to an install, Firebase can share your device's <strong>advertising identifier (IDFA)</strong> with Google Ads, where it is matched against advertisements you were shown. Under Apple's rules this counts as <em>tracking</em>, so:</p>
+      <p>We advertise the App. To learn which advertisement led to an install, Firebase can share your device's <strong>advertising identifier (IDFA)</strong> with Google Ads, where it is matched against advertisements you were shown. <strong>AppsFlyer</strong>, an install measurement service, receives a report that the App was installed and opened, the same usage events, and — only if you allow tracking — the same advertising identifier. Under Apple's rules this counts as <em>tracking</em>, so:</p>
       <ul>
         <li>iOS asks your permission first, through the standard <strong>App Tracking Transparency</strong> prompt.</li>
         <li><strong>If you decline</strong>, no advertising identifier is read, and iOS additionally blocks the App's analytics traffic to Google's measurement endpoint. The App works exactly the same either way.</li>
@@ -323,7 +323,7 @@
         <li>Your own profile details — name, email, phone or photo</li>
         <li>Your contacts</li>
         <li>Your photos, or any PDF statement you generate</li>
-        <li>Your PIN (only a one-way SHA-256 hash is stored on your device, never sent anywhere)</li>
+        <li>Your PIN (only a one-way SHA-256 hash is stored, on your device and in any backup or export you make)</li>
         <li>Your location</li>
         <li>Any data on a server operated by us (we have none)</li>
       </ul>
@@ -363,6 +363,7 @@
           <tr><td>RevenueCat</td><td>Subscription validation</td><td>Subscription-related identifiers, purchase/entitlement information, and associated technical information</td></tr>
           <tr><td><a href="https://amplitude.com/privacy">Amplitude</a></td><td>Product analytics</td><td>Anonymous event names and properties, a generated device identifier, app version, device model and OS version</td></tr>
           <tr><td><a href="https://firebase.google.com/support/privacy">Google — Firebase Analytics &amp; Crashlytics</a></td><td>Product analytics, advertising measurement, crash reporting</td><td>The same anonymous events, crash logs and diagnostics, and — only if you allow tracking — your device's advertising identifier</td></tr>
+          <tr><td><a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer</a></td><td>Measuring which advertisement or link led to an install</td><td>The same anonymous events, a generated installation identifier, device model and OS version, and — only if you allow tracking — your device's advertising identifier</td></tr>
           <tr><td><a href="https://firebase.google.com/support/privacy">Google — Firebase Cloud Messaging</a></td><td>Push notifications</td><td>A push token issued to your installation</td></tr>
         </tbody>
       </table>
